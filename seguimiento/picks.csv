@@ -1500,14 +1500,14 @@ TT Cup,tt,2026-11-28,17:45,APUESTA,Pawlik D.,Krupnik J.,0.534,1.87,2.06,2.44,,2.
 Elite Series,elite,2026-11-28,17:45,FLOJO,Kukawka M.,Cioch B.,0.584,1.71,1.89,2.23,,1.444,-0.157,,,,1.444,4,ganado,3-1,0.44,,2026-11-28 15:51,,finished,b13524594,,si,1.444,bot,NO,0.44,A,1.444,,-0.084,-2.866
 Czech Liga Pro,lp,2026-11-28,18:00,FLOJO,Regner M.,Vondrak M.,0.471,2.12,2.34,2.76,,2.0,-0.058,,,,1.666,4,ganado,3-1,1.0,,2026-11-28 15:55,,finished,b13519719,,si,2.0,bot,NO,1.0,LP,2.0,,0.157,0.704
 Czech Liga Pro,lp,2026-11-28,18:00,SOSPECHOSO,Holovatiuk Y.,Sedlak M.,0.391,2.56,2.81,3.32,,3.75,0.467,,,,5.5,4,perdido,1-3,-1,,2026-11-28 15:55,305,finished,b13519749,,si,3.75,bot,SI,-1,LP,3.75,,0.421,-0.879
-Czech Liga Pro,lp,2026-11-28,18:00,FLOJO,Havrda L.,Mutl D.,0.549,1.82,2.01,2.37,,1.727,-0.053,,,,,4,pendiente,,,,2026-11-28 15:55,,inprogress,b13519882,,si,1.727,bot,NO,,LP,1.909,,2.752,-1.64
-TT Cup,tt,2026-11-28,18:10,FLOJO,Dzida L.,Kantor L.,0.502,1.99,2.19,2.59,,1.833,-0.08,,,,,1,pendiente,,,,2026-11-28 16:05,,inprogress,b13523815,,si,1.833,bot,NO,,A,1.833,,-1.194,1.164
+Czech Liga Pro,lp,2026-11-28,18:00,FLOJO,Havrda L.,Mutl D.,0.549,1.82,2.01,2.37,,1.727,-0.053,,,,1.727,4,perdido,1-3,-1,,2026-11-28 15:55,,finished,b13519882,,si,1.727,bot,NO,-1,LP,1.909,,2.752,-1.64
+TT Cup,tt,2026-11-28,18:10,FLOJO,Dzida L.,Kantor L.,0.502,1.99,2.19,2.59,,1.833,-0.08,,,,1.666,1,perdido,0-3,-1,,2026-11-28 16:05,,finished,b13523815,,si,1.833,bot,NO,-1,A,1.833,,-1.194,1.164
 Elite Series,elite,2026-11-28,18:15,FLOJO,Skorupa J.,Baran M.,0.568,1.76,1.94,2.29,,1.727,-0.02,,,,,4,pendiente,,,,2026-11-28 16:10,,inprogress,b13524489,,si,1.727,bot,NO,,A,1.727,,0.391,-2.683
-TT Cup,tt,2026-11-28,18:15,FLOJO,Chaloupka F.,Kleprlik K.,0.567,1.76,1.94,2.29,,1.727,-0.022,,,,,1,pendiente,,,,2026-11-28 16:16,,inprogress,b13523704,,si,1.727,bot,NO,,A,1.727,,-0.461,-1.965
-Elite Series,elite,2026-11-28,18:30,FLOJO,Sulkowski B.,Cioch B.,0.567,1.76,1.94,2.29,,1.5,-0.15,,,,,4,pendiente,,,,2026-11-28 16:25,,notstarted,b13520401,,si,1.5,bot,NO,,A,1.5,,0.18,-2.866
-Czech Liga Pro,lp,2026-11-28,18:30,SOSPECHOSO,Foltynek J.,Stolba M.,0.448,2.23,2.46,2.9,,3.0,0.343,,,,,1,pendiente,,,,2026-11-28 16:25,,notstarted,b13519795,,si,3.0,bot,NO,,LP,3.0,,-0.388,-3.967
-Czech Liga Pro,lp,2026-11-28,18:30,FUERTE,Hofman D.,Louda J.,0.586,1.71,1.88,2.22,,2.0,0.172,,,,,1,pendiente,,,,2026-11-28 16:25,,notstarted,b13519846,,si,2.0,bot,NO,,LP,2.0,,1.523,0.727
-Czech Liga Pro,lp,2026-11-28,18:30,FLOJO,Kolek D.,Zurek F.,0.508,1.97,2.17,2.56,,1.833,-0.07,,,,,1,pendiente,,,,2026-11-28 16:26,,notstarted,b13519897,,si,1.833,bot,NO,,LP,1.833,,-0.028,-0.642
+TT Cup,tt,2026-11-28,18:15,FLOJO,Chaloupka F.,Kleprlik K.,0.567,1.76,1.94,2.29,,1.727,-0.022,,,,2.625,1,ganado,3-1,0.73,,2026-11-28 16:16,,finished,b13523704,,si,1.727,bot,NO,0.73,A,1.727,,-0.461,-1.965
+Elite Series,elite,2026-11-28,18:30,FLOJO,Sulkowski B.,Cioch B.,0.567,1.76,1.94,2.29,,1.5,-0.15,,,,,4,pendiente,,,,2026-11-28 16:25,,inprogress,b13520401,,si,1.5,bot,NO,,A,1.5,,0.18,-2.866
+Czech Liga Pro,lp,2026-11-28,18:30,SOSPECHOSO,Foltynek J.,Stolba M.,0.448,2.23,2.46,2.9,,3.0,0.343,,,,,1,pendiente,,,,2026-11-28 16:25,,inprogress,b13519795,,si,3.0,bot,NO,,LP,3.0,,-0.388,-3.967
+Czech Liga Pro,lp,2026-11-28,18:30,FUERTE,Hofman D.,Louda J.,0.586,1.71,1.88,2.22,,2.0,0.172,,,,,1,pendiente,,,,2026-11-28 16:25,,inprogress,b13519846,,si,2.0,bot,NO,,LP,2.0,,1.523,0.727
+Czech Liga Pro,lp,2026-11-28,18:30,FLOJO,Kolek D.,Zurek F.,0.508,1.97,2.17,2.56,,1.833,-0.07,,,,,1,pendiente,,,,2026-11-28 16:26,,inprogress,b13519897,,si,1.833,bot,NO,,LP,1.833,,-0.028,-0.642
 TT Cup,tt,2026-11-28,19:25,FLOJO,Fiklik O.,Kral A.,0.422,2.37,2.6,3.08,,1.666,-0.296,,,,,1,pendiente,,,,2026-11-28 17:22,,notstarted,b13523682,,si,1.666,bot,NO,,A,1.666,,-1.691,-0.651
 Elite Series,elite,2026-11-28,19:45,APUESTA,Skorupa J.,Gesiarz P.,0.454,2.2,2.42,2.86,,2.25,0.022,,,,,5,pendiente,,,,2026-11-28 17:43,,notstarted,b13524623,,si,2.25,bot,NO,,A,2.25,,-0.568,0.629
 Czech Liga Pro,lp,2026-11-28,20:00,FLOJO,Brozhik K.,Stolfa J.,0.425,2.35,2.59,3.06,,1.833,-0.221,,,,,5,pendiente,,,,2026-11-28 17:56,,notstarted,b13518920,,si,1.833,bot,NO,,LP,1.833,,2.314,1.659
@@ -1515,3 +1515,6 @@ Czech Liga Pro,lp,2026-11-28,20:00,FLOJO,Briza F.,Kolar M.,0.452,2.21,2.43,2.87,
 Elite Series,elite,2026-11-28,20:05,FLOJO,Woskowicz M.,Cioch B.,0.483,2.07,2.28,2.69,,2.0,-0.033,,,,,5,pendiente,,,,2026-11-28 18:01,,notstarted,b13520493,,si,2.0,bot,NO,,A,2.0,,-0.322,-2.866
 TT Cup,tt,2026-11-28,20:10,APUESTA,Velky Jr D.,Palat J.,0.504,1.98,2.18,2.58,,2.0,0.009,,,,,3,pendiente,,,,2026-11-28 18:05,,notstarted,b13524413,,si,2.0,bot,NO,,A,2.0,,-1.763,-0.796
 TT Cup,tt,2026-11-28,20:15,FLOJO,Krupnik J.,Vitasek D.,0.477,2.09,2.3,2.72,,1.909,-0.089,,,,,3,pendiente,,,,2026-11-28 18:10,,notstarted,b13523723,,si,1.909,bot,NO,,A,1.909,,-2.048,2.536
+Elite Series,elite,2026-11-28,18:50,SIN CUOTA,Bladziak K.,Kubiak A.,0.291,3.43,3.78,4.47,,,,,,,,4,pendiente,,,,2026-11-28 18:20,,notstarted,b13525234,,si,,,,,A,,,-0.746,0.254
+Czech Liga Pro,lp,2026-11-28,20:30,FLOJO,Zurek F.,Zientek Z.,0.452,2.21,2.44,2.88,,1.571,-0.291,,,,,2,pendiente,,,,2026-11-28 18:25,,notstarted,b13518692,,si,1.571,bot,NO,,LP,1.727,,0.415,1.273
+Elite Series,elite,2026-11-28,18:55,SIN CUOTA,Guminski K.,Kotwica D.,0.472,2.12,2.33,2.75,,,,,,,,5,pendiente,,,,2026-11-28 18:27,,notstarted,b13525248,,si,,,,,A,,,-1.361,1.055
