@@ -323,7 +323,6 @@
   "sin_cuota_caliente": 10
  },
  "textos": {
-  "tt:2078": "\ud83d\udd25 PICK TT CUP \u00b7 17:55\n\u2705 VELIIEV A.\nvs Kulveit J.\n\n\ud83d\udcb0 Se apuesta con cuota \u2265 1.85\n\ud83d\udfe2 la cuota llega \u00b7 \ud83d\udd34 no llega \u00b7 \u26aa sin cuota\n\u21a9\ufe0f Si sale \u26aa, responde con tu cuota de BetCris\n\nProb. 54% \u00b7 ya ha jugado 3 hoy, rival a\u00fan no\n\ud83e\uddea Seguimiento",
   "tt:2079": "\ud83d\udd25 PICK TT CUP \u00b7 18:05\n\u2705 LOVL J.\nvs Chmelicek M.\n\n\ud83d\udcb0 Se apuesta con cuota \u2265 1.50\n\ud83d\udfe2 la cuota llega \u00b7 \ud83d\udd34 no llega \u00b7 \u26aa sin cuota\n\u21a9\ufe0f Si sale \u26aa, responde con tu cuota de BetCris\n\nProb. 67% \u00b7 ya ha jugado 4 hoy, rival a\u00fan no\n\ud83e\uddea Seguimiento",
   "elite:745": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 18:05\n\u2705 KOLODZIEJ K.\nvs Kolek M.\n\n\ud83d\udcb0 APUESTA si BetCris est\u00e1 entre 1.25 y 2.00\n\u274c m\u00e1s de 2.00 (no es favorito) \u2192 no apostar\n\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\nSofascore: sin cuota \u00b7 Elo le da 57%\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
   "tt:2080": "\ud83d\udd25 PICK TT CUP \u00b7 18:15\n\u2705 SOBOTA M.\nvs Krupnik Jr L.\n\n\ud83d\udcb0 Se apuesta con cuota \u2265 2.33\n\ud83d\udfe2 la cuota llega \u00b7 \ud83d\udd34 no llega \u00b7 \u26aa sin cuota\n\u21a9\ufe0f Si sale \u26aa, responde con tu cuota de BetCris\n\nProb. 43% \u00b7 ya ha jugado 1 hoy, rival a\u00fan no\n\ud83e\uddea Seguimiento",
@@ -622,9 +621,10 @@
   "tt:2267": "\ud83d\udd25 PICK TT CUP \u00b7 17:45\n\u2705 PAWLIK D.\nvs Krupnik J.\n\n\ud83d\udcb0 Cuota del bot 2.00 \u00b7 m\u00ednimo 1.87\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "lp:305": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 18:00\n\u2705 HOLOVATIUK Y.\nvs Sedlak M.\n\n\ud83d\udcb0 Cuota del bot 3.75 \u00b7 m\u00ednimo 2.56\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 47% por encima de su valor\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "lp:309": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 13:30\n\u2705 GULIAK R.\nvs Osvald P.\n\n\ud83d\udcb0 Cuota del bot 2.62 \u00b7 m\u00ednimo 1.91\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 38% por encima de su valor\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
-  "tt:2275": "\ud83d\udd25 PICK TT CUP \u00b7 14:50\n\u2705 KOUTNIK V.\nvs Holik S.\n\n\ud83d\udcb0 Cuota del bot 1.91 \u00b7 m\u00ednimo 1.87\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 5 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
+  "tt:2275": "\ud83d\udd25 PICK TT CUP \u00b7 14:50\n\u2705 KOUTNIK V.\nvs Holik S.\n\n\ud83d\udcb0 Cuota del bot 1.91 \u00b7 m\u00ednimo 1.87\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 5 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
+  "tt:2279": "\ud83d\udd25 PICK TT CUP \u00b7 17:15\n\u2705 KRUPNIK J.\nvs Precek E.\n\n\ud83d\udcb0 Cuota del bot 1.73 \u00b7 m\u00ednimo 1.67\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
  },
- "latido": "2026-11-29 14:55",
+ "latido": "2026-11-29 15:10",
  "aviso_hist_15005": "2026-11-14 19:15",
  "aviso_hist_19041": "2026-11-14 19:15",
  "elite_a": "2026-11-25",
