@@ -1583,7 +1583,9 @@ Czech Liga Pro,lp,2026-11-29,13:30,SOSPECHOSO,Guliak R.,Osvald P.,0.524,1.91,2.1
 Czech Liga Pro,lp,2026-11-29,13:30,FLOJO,Barta M.,Berdych P.,0.517,1.93,2.13,2.51,,1.727,-0.107,,,,2.1,3,ganado,3-1,0.73,,2026-11-29 11:25,,finished,b13524765,,si,1.727,bot,NO,0.73,LP,1.727,,0.788,-3.417
 Czech Liga Pro,lp,2026-11-29,14:00,APUESTA,Barta M.,Strnad 1964 J.,0.452,2.21,2.44,2.88,,2.25,0.016,,,,2.25,4,ganado,3-1,1.25,,2026-11-29 11:55,,finished,b13524831,,si,2.25,bot,NO,1.25,LP,2.25,,0.721,-1.588
 Czech Liga Pro,lp,2026-11-29,14:00,FLOJO,Taichman I.,Osvald P.,0.468,2.14,2.35,2.78,,2.1,-0.018,,,,2.1,4,perdido,1-3,-1,,2026-11-29 11:55,,finished,b13524888,,si,2.1,bot,NO,-1,LP,1.833,,-1.562,-3.133
-Czech Liga Pro,lp,2026-11-29,14:30,FLOJO,Hruska Sr V.,Berdych P.,0.503,1.99,2.19,2.58,,1.8,-0.094,,,,,1,pendiente,,,,2026-11-29 12:26,,notstarted,b13524959,,si,1.8,bot,NO,,LP,1.8,,-2.854,-3.417
-TT Cup,tt,2026-11-29,14:35,FUERTE,Martin J.,Trnka T.,0.472,2.12,2.33,2.75,,2.75,0.298,,,,,1,pendiente,,,,2026-11-29 12:30,,notstarted,b13526567,,si,2.75,bot,NO,,A,2.75,,-3.667,-1.85
+Czech Liga Pro,lp,2026-11-29,14:30,FLOJO,Hruska Sr V.,Berdych P.,0.503,1.99,2.19,2.58,,1.8,-0.094,,,,,1,anulado,,0,,2026-11-29 12:26,,inprogress,b13524959,,si,1.8,bot,NO,0,LP,1.8,,-2.854,-3.417
+TT Cup,tt,2026-11-29,14:35,FUERTE,Martin J.,Trnka T.,0.472,2.12,2.33,2.75,,2.75,0.298,,,,,1,pendiente,,,,2026-11-29 12:30,,inprogress,b13526567,,si,2.75,bot,NO,,A,2.75,,-3.667,-1.85
 TT Cup,tt,2026-11-29,14:50,APUESTA,Koutnik V.,Holik S.,0.536,1.87,2.05,2.42,,1.909,0.024,,,,,5,pendiente,,,,2026-11-29 12:45,2275,notstarted,b13526606,,si,1.909,bot,SI,,A,2.1,,-0.456,-0.496
 TT Cup,tt,2026-11-29,16:05,FLOJO,Chmelicek M.,Dvorak M.,0.629,1.59,1.75,2.07,,1.333,-0.162,,,,,4,pendiente,,,,2026-11-29 14:00,,notstarted,b13527759,,si,1.333,bot,NO,,A,1.333,,-0.03,-0.887
+TT Cup,tt,2026-11-29,16:35,FLOJO,Mezlik S.,Vranca J.,0.528,1.89,2.08,2.46,,1.571,-0.17,,,,,4,pendiente,,,,2026-11-29 14:30,,notstarted,b13527844,,si,1.571,bot,NO,,A,1.571,,1.095,0.14
+TT Cup,tt,2026-11-29,16:45,FUERTE,Molin T.,Chaloupka F.,0.454,2.2,2.42,2.86,,2.5,0.136,,,,,3,pendiente,,,,2026-11-29 14:40,,notstarted,b13527755,,si,2.5,bot,NO,,A,2.5,,0.23,0.688
