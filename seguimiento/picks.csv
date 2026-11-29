@@ -1540,9 +1540,12 @@ Czech Liga Pro,lp,2026-11-28,22:30,APUESTA,Adamczyk R.,Blaha M.,0.621,1.61,1.77,
 Czech Liga Pro,lp,2026-11-28,22:30,FLOJO,Brozhik K.,Cermak V.,0.548,1.82,2.01,2.37,,1.571,-0.139,,,,1.571,6,ganado,3-2,0.57,,2026-11-28 20:25,,finished,b13519293,,si,1.571,bot,NO,0.57,LP,1.571,,2.076,-0.061
 TT Cup,tt,2026-11-28,23:25,SOSPECHOSO,Kral A.,Kosacky A.,0.481,2.08,2.29,2.71,,3.5,0.682,,,,3.5,4,perdido,2-3,-1,,2026-11-28 21:21,,finished,b13524456,,si,3.5,bot,NO,-1,A,3.4,,-2.68,-0.053
 Elite Series,elite,2026-11-28,21:55,SIN CUOTA,Sawicki G.,Nowak J.,0.378,2.65,2.91,3.44,,,,,,,,6,ganado,3-1,,,2026-11-28 21:24,,finished,b13525969,,si,,,,,A,,,2.527,-0.092
-Czech Liga Pro,lp,2026-11-29,02:30,SOSPECHOSO,Cupec D.,Stach V.,0.495,2.02,2.22,2.62,,3.25,0.61,,,,,1,pendiente,,,,2026-11-29 00:25,,notstarted,b13519278,,si,3.25,bot,NOCHE,,LP,3.25,,-3.715,-2.456
-Czech Liga Pro,lp,2026-11-29,02:30,APUESTA,Klement M.,Urbaniec R.,0.483,2.07,2.28,2.69,,2.1,0.014,,,,,1,pendiente,,,,2026-11-29 00:25,,notstarted,b13519294,,si,2.1,bot,NOCHE,,LP,2.1,,-1.105,-1.109
-Czech Liga Pro,lp,2026-11-29,02:30,FLOJO,Postelt V.,Cermak V.,0.449,2.23,2.45,2.9,,2.2,-0.013,,,,,1,pendiente,,,,2026-11-29 00:25,,notstarted,b13519377,,si,2.2,bot,NOCHE,,LP,2.2,,-0.545,0.287
+Czech Liga Pro,lp,2026-11-29,02:30,SOSPECHOSO,Cupec D.,Stach V.,0.495,2.02,2.22,2.62,,3.25,0.61,,,,,1,pendiente,,,,2026-11-29 00:25,,inprogress,b13519278,,si,3.25,bot,NOCHE,,LP,3.25,,-3.715,-2.456
+Czech Liga Pro,lp,2026-11-29,02:30,APUESTA,Klement M.,Urbaniec R.,0.483,2.07,2.28,2.69,,2.1,0.014,,,,,1,pendiente,,,,2026-11-29 00:25,,inprogress,b13519294,,si,2.1,bot,NOCHE,,LP,2.1,,-1.105,-1.109
+Czech Liga Pro,lp,2026-11-29,02:30,FLOJO,Postelt V.,Cermak V.,0.449,2.23,2.45,2.9,,2.2,-0.013,,,,,1,pendiente,,,,2026-11-29 00:25,,inprogress,b13519377,,si,2.2,bot,NOCHE,,LP,2.2,,-0.545,0.287
 Elite Series,elite,2026-11-29,03:25,APUESTA,Malcher K.,Karpiuk M.,0.503,1.99,2.19,2.58,,2.0,0.006,,,,,1,pendiente,,,,2026-11-29 01:20,,notstarted,b13524908,,si,2.0,bot,NOCHE,,A,2.0,,0.193,2.3
 Czech Liga Pro,lp,2026-11-29,03:30,APUESTA,Urbaniec R.,Skakal M.,0.518,1.93,2.13,2.51,,2.0,0.035,,,,,1,pendiente,,,,2026-11-29 01:26,,notstarted,b13519464,,si,2.0,bot,NOCHE,,LP,2.0,,-0.997,0.574
 Elite Series,elite,2026-11-29,03:30,SIN CUOTA,Adach R.,Sikon M.,0.604,1.66,1.82,2.15,,,,,,,,1,pendiente,,,,2026-11-29 02:06,,notstarted,b13520091,,si,,,NOCHE,,A,,,1.544,1.881
+Elite Series,elite,2026-11-29,02:45,SIN CUOTA,Oracz J.,Kocik T.,0.522,1.92,2.11,2.49,,,,,,,,1,pendiente,,,,2026-11-29 02:20,,notstarted,b13526912,,si,,,NOCHE,,A,,,0.134,-2.431
+Elite Series,elite,2026-11-29,03:10,SIN CUOTA,Sawicki G.,Wiza R.,0.404,2.47,2.72,3.22,,,,,,,,1,pendiente,,,,2026-11-29 02:20,,notstarted,b13526916,,si,,,NOCHE,,A,,,0.77,0.138
+Elite Series,elite,2026-11-29,03:35,SIN CUOTA,Kubiak A.,Zawistowski K.,0.349,2.86,3.15,3.72,,,,,,,,1,pendiente,,,,2026-11-29 02:24,,notstarted,b13526928,,si,,,NOCHE,,A,,,-1.698,0.978
