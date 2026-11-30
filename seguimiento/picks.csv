@@ -1717,11 +1717,11 @@ Elite Series,elite,2026-11-30,17:25,SIN CUOTA,Schaniel K.,Rolak J.,0.638,1.57,1.
 Elite Series,elite,2026-11-30,17:25,FLOJO,Stapor R.,Smoter A.,0.457,2.19,2.41,2.84,,2.0,-0.085,,,,1.666,3,ganado,3-1,1.0,,2026-11-30 15:20,,finished,b13529641,,si,2.0,bot,NO,1.0,A,2.0,,-1.137,2.537
 Czech Liga Pro,lp,2026-11-30,17:30,FLOJO,Robin Wagner M.,Klement M.,0.513,1.95,2.15,2.54,,1.666,-0.146,,,,1.571,3,perdido,2-3,-1,,2026-11-30 15:25,,finished,b13528559,,si,1.666,bot,NO,-1,LP,1.666,,-0.092,-2.854
 TT Cup,tt,2026-11-30,17:20,FLOJO,Kulisek M.,Martin Rek A.,0.528,1.89,2.08,2.46,,1.833,-0.033,,,,1.533,1,perdido,1-3,-1,,2026-11-30 15:33,,finished,b13533781,,si,1.833,bot,NO,-1,A,1.833,,2.159,-2.465
-TT Cup,tt,2026-11-30,17:50,FUERTE,Sulc M.,Hyza D.,0.419,2.39,2.62,3.1,,2.625,0.1,,,,,1,pendiente,,,,2026-11-30 15:46,,inprogress,b13533681,,si,2.625,bot,NO,,A,2.625,,-2.299,0.475
-Czech Liga Pro,lp,2026-11-30,18:00,FLOJO,Sychra M.,Klement M.,0.51,1.96,2.16,2.55,,1.727,-0.119,,,,,4,pendiente,,,,2026-11-30 15:55,,inprogress,b13528710,,si,1.727,bot,NO,,LP,1.615,,0.005,-2.854
+TT Cup,tt,2026-11-30,17:50,FUERTE,Sulc M.,Hyza D.,0.419,2.39,2.62,3.1,,2.625,0.1,,,,2.25,1,perdido,1-3,-1,,2026-11-30 15:46,,finished,b13533681,,si,2.625,bot,NO,-1,A,2.625,,-2.299,0.475
+Czech Liga Pro,lp,2026-11-30,18:00,FLOJO,Sychra M.,Klement M.,0.51,1.96,2.16,2.55,,1.727,-0.119,,,,1.727,4,perdido,0-3,-1,,2026-11-30 15:55,,finished,b13528710,,si,1.727,bot,NO,-1,LP,1.615,,0.005,-2.854
 TT Cup,tt,2026-11-30,18:10,FLOJO,Velky Jr D.,Srubar M.,0.469,2.13,2.34,2.77,,1.909,-0.104,,,,,1,pendiente,,,,2026-11-30 16:05,,inprogress,b13532699,,si,1.909,bot,NO,,A,1.909,,-0.631,-1.658
-TT Cup,tt,2026-11-30,18:15,FLOJO,Ogrocki T.,Drozd A.,0.427,2.34,2.58,3.04,,2.0,-0.146,,,,,1,pendiente,,,,2026-11-30 16:10,,notstarted,b13532572,,si,2.0,bot,NO,,A,2.0,,-0.877,0.997
-TT Cup,tt,2026-11-30,18:20,FUERTE,Sulc M.,Martin Rek A.,0.453,2.21,2.43,2.87,,2.625,0.188,,,,,1,pendiente,,,,2026-11-30 16:15,,notstarted,b13533656,,si,2.625,bot,NO,,A,2.625,,-2.299,-2.465
+TT Cup,tt,2026-11-30,18:15,FLOJO,Ogrocki T.,Drozd A.,0.427,2.34,2.58,3.04,,2.0,-0.146,,,,,1,pendiente,,,,2026-11-30 16:10,,inprogress,b13532572,,si,2.0,bot,NO,,A,2.0,,-0.877,0.997
+TT Cup,tt,2026-11-30,18:20,FUERTE,Sulc M.,Martin Rek A.,0.453,2.21,2.43,2.87,,2.625,0.188,,,,,1,pendiente,,,,2026-11-30 16:15,,inprogress,b13533656,,si,2.625,bot,NO,,A,2.625,,-2.299,-2.465
 Elite Series,elite,2026-11-30,18:30,FUERTE,Rudomina K.,Kwodawski B.,0.647,1.55,1.7,2.01,,1.833,0.185,,,,,3,pendiente,,,,2026-11-30 16:25,959,notstarted,b13529639,,si,1.833,bot,SI,,A,1.833,,0.279,-1.459
 Czech Liga Pro,lp,2026-11-30,18:30,FLOJO,Brozhik K.,Zmuda P.,0.506,1.98,2.18,2.57,,1.666,-0.157,,,,,1,pendiente,,,,2026-11-30 16:25,,notstarted,b13528694,,si,1.666,bot,NO,,LP,1.571,,-0.698,-0.657
 Czech Liga Pro,lp,2026-11-30,18:30,FUERTE,Vales J.,Zajicek J.,0.446,2.24,2.47,2.91,,2.625,0.171,,,,,1,pendiente,,,,2026-11-30 16:25,,notstarted,b13528714,,si,2.625,bot,NO,,LP,2.625,,0.342,-0.624
@@ -1740,3 +1740,4 @@ Czech Liga Pro,lp,2026-11-30,20:00,SIN CUOTA,Pagac Z.,Kern L.,0.408,2.45,2.7,3.1
 Elite Series,elite,2026-11-30,20:05,FLOJO,Smoter A.,Kwodawski B.,0.67,1.49,1.64,1.94,,1.444,-0.032,,,,,1,pendiente,,,,2026-11-30 18:00,,notstarted,b13533069,,si,1.444,bot,NO,,A,1.444,,1.364,-1.459
 TT Cup,tt,2026-11-30,20:10,FLOJO,Velky Jr D.,Lasota L.,0.463,2.16,2.37,2.81,,1.666,-0.228,,,,,2,pendiente,,,,2026-11-30 18:05,,notstarted,b13532621,,si,1.666,bot,NO,,A,1.666,,0.396,2.943
 Elite Series,elite,2026-11-30,20:10,FLOJO,Nocun Z.,Lamer M.,0.767,1.3,1.43,1.69,,1.25,-0.041,,,,,1,pendiente,,,,2026-11-30 18:05,,notstarted,b13533106,,si,1.25,bot,NO,,A,1.25,,-1.052,-1.781
+Elite Series,elite,2026-11-30,20:20,SIN CUOTA,Marud G.,Nowak J.,0.542,1.85,2.03,2.4,,,,,,,,6,pendiente,,,,2026-11-30 18:15,,notstarted,b13528280,,si,,,,,A,,,0.994,0.109
