@@ -326,7 +326,6 @@
   "sin_cuota_caliente": 10
  },
  "textos": {
-  "tt:2084": "\ud83d\udd25 PICK TT CUP \u00b7 19:25\n\u2705 VELIIEV A.\nvs Melichar J.\n\n\ud83d\udcb0 Se apuesta con cuota \u2265 1.78\n\ud83d\udfe2 la cuota llega \u00b7 \ud83d\udd34 no llega \u00b7 \u26aa sin cuota\n\u21a9\ufe0f Si sale \u26aa, responde con tu cuota de BetCris\n\nProb. 56% \u00b7 ya ha jugado 4 hoy, rival a\u00fan no\n\ud83e\uddea Seguimiento",
   "elite:748": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 19:40\n\u2705 KOLODZIEJ K.\nvs Staszczyk K.\n\n\ud83d\udcb0 APUESTA si BetCris \u2265 1.40\n\u274c menos de 1.40 \u2192 no apostar\n\n\ud83d\udd25 ya ha jugado 6 hoy, rival a\u00fan no\nSofascore: 1.40 (favorito)\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
   "elite:749": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 19:45\n\u2705 MUGOWSKI A.\nvs Linek A.\n\n\ud83d\udcb0 APUESTA si BetCris est\u00e1 entre 1.25 y 2.00\n\u274c m\u00e1s de 2.00 (no es favorito) \u2192 no apostar\n\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\nSofascore: sin cuota \u00b7 Elo le da 60%\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
   "elite:750": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 19:55\n\u2705 SZYMIK R.\nvs Badura J.\n\n\ud83d\udcb0 APUESTA si BetCris est\u00e1 entre 1.25 y 2.00\n\u274c m\u00e1s de 2.00 (no es favorito) \u2192 no apostar\n\n\ud83d\udd25 ya ha jugado 9 hoy, rival a\u00fan no\nSofascore: sin cuota \u00b7 Elo le da 62%\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
@@ -625,9 +624,10 @@
   "tt:2283": "\ud83d\udd25 PICK TT CUP \u00b7 21:45\n\u2705 JANCAK R.\nvs Ogrocki T.\n\n\ud83d\udcb0 Cuota del bot 2.50 \u00b7 m\u00ednimo 1.88\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "tt:2287": "\ud83d\udd25 PICK TT CUP \u00b7 13:40\n\u2705 JOKIEL P.\nvs Molin V.\n\n\ud83d\udcb0 Cuota del bot 2.10 \u00b7 m\u00ednimo 1.92\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "elite:957": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 14:05\n\u2705 STASZCZYK K.\nvs Jadczyk M.\n\n\ud83d\udcb0 Cuota del bot 3.25 \u00b7 m\u00ednimo 2.78\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 6 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
-  "lp:312": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 16:00\n\u2705 PARIL O.\nvs Biolek M.\n\n\ud83d\udcb0 Cuota del bot 2.25 \u00b7 m\u00ednimo 2.14\n\ud83d\udcc8 llega en mejor forma que el rival\n\u2b06\ufe0f la cuota sube: abri\u00f3 a 2.20\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
+  "lp:312": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 16:00\n\u2705 PARIL O.\nvs Biolek M.\n\n\ud83d\udcb0 Cuota del bot 2.25 \u00b7 m\u00ednimo 2.14\n\ud83d\udcc8 llega en mejor forma que el rival\n\u2b06\ufe0f la cuota sube: abri\u00f3 a 2.20\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
+  "elite:959": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 18:30\n\u2705 RUDOMINA K.\nvs Kwodawski B.\n\n\ud83d\udcb0 Cuota del bot 1.83 \u00b7 m\u00ednimo 1.55\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
  },
- "latido": "2026-11-30 16:14",
+ "latido": "2026-11-30 16:28",
  "aviso_hist_15005": "2026-11-14 19:15",
  "aviso_hist_19041": "2026-11-14 19:15",
  "elite_a": "2026-11-25",
