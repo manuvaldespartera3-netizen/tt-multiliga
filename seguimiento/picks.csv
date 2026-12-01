@@ -1790,7 +1790,7 @@ Czech Liga Pro,lp,2026-12-01,10:30,FLOJO,Regner M.,Pikous M.,0.424,2.36,2.59,3.0
 Czech Liga Pro,lp,2026-12-01,10:30,APUESTA,Zientek Z.,Kocian V.,0.397,2.52,2.77,3.28,,2.625,0.041,,,,2.25,1,ganado,3-2,1.62,,2026-12-01 08:27,,finished,b13532841,,si,2.625,bot,NO,1.62,LP,2.625,,-0.465,1.436
 Elite Series,elite,2026-12-01,11:00,FLOJO,Braun J.,Staszczyk K.,0.414,2.41,2.66,3.14,,1.533,-0.365,,,,,4,pendiente,,,,2026-12-01 08:55,,inprogress,b13533369,,si,1.533,bot,NO,,A,1.285,,-0.053,0.976
 Elite Series,elite,2026-12-01,11:00,SIN CUOTA,Krcil F.,Zochniak J.,0.325,3.08,3.39,4.0,,,,,,,,3,pendiente,,,,2026-12-01 08:55,,notstarted,b13535248,,si,,,,,A,,,0.127,-0.245
-Elite Series,elite,2026-12-01,11:20,SOSPECHOSO,Malachowski M.,Wloczko K.,0.628,1.59,1.75,2.07,,2.2,0.383,,,,,3,pendiente,,,,2026-12-01 09:15,962,notstarted,b13533257,,si,2.2,bot,SI,,A,2.2,,-0.141,-0.307
+Elite Series,elite,2026-12-01,11:20,SOSPECHOSO,Malachowski M.,Wloczko K.,0.628,1.59,1.75,2.07,,2.2,0.383,,,,,3,pendiente,,,,2026-12-01 09:15,962,inprogress,b13533257,,si,2.2,bot,SI,,A,2.2,,-0.141,-0.307
 Elite Series,elite,2026-12-01,11:20,SIN CUOTA,Sobel A.,Stapor R.,0.543,1.84,2.03,2.39,,,,,,,,4,pendiente,,,,2026-12-01 09:15,,notstarted,b13534276,,si,,,,,A,,,0.152,0.329
 TT Cup,tt,2026-12-01,11:25,APUESTA,Balcar F.,Kral A.,0.504,1.98,2.18,2.58,,2.1,0.058,,,,,1,pendiente,,,,2026-12-01 09:20,,notstarted,b13535702,,si,2.1,bot,NO,,A,2.0,,1.783,0.004
 TT Cup,tt,2026-12-01,11:40,FLOJO,Sedlacek R.,Velky Jr D.,0.473,2.11,2.33,2.75,,1.8,-0.149,,,,,2,pendiente,,,,2026-12-01 09:35,,notstarted,b13535906,,si,1.8,bot,NO,,A,1.8,,2.59,0.831
@@ -1804,3 +1804,4 @@ Czech Liga Pro,lp,2026-12-01,12:00,APUESTA,Regner M.,Vejvoda V.,0.564,1.77,1.95,
 Czech Liga Pro,lp,2026-12-01,13:00,FLOJO,Robin Wagner M.,Vejvoda V.,0.454,2.2,2.42,2.86,,1.909,-0.134,,,,,3,pendiente,,,,2026-12-01 10:55,,notstarted,b13532711,,si,1.909,bot,NO,,LP,1.833,,-0.176,-2.123
 Czech Liga Pro,lp,2026-12-01,13:00,FLOJO,Pilch J.,Szotek D.,0.516,1.94,2.13,2.52,,1.444,-0.254,,,,,2,pendiente,,,,2026-12-01 10:55,,notstarted,b13533833,,si,1.444,bot,NO,,LP,1.571,,1.587,2.269
 Czech Liga Pro,lp,2026-12-01,13:00,FLOJO,Tuma D.,Brozhik K.,0.467,2.14,2.35,2.78,,1.909,-0.108,,,,,3,pendiente,,,,2026-12-01 10:55,,notstarted,b13533946,,si,1.909,bot,NO,,LP,2.2,,0.712,0.344
+Elite Series,elite,2026-12-01,13:15,FLOJO,Malachowski M.,Staszczyk K.,0.544,1.84,2.02,2.39,,1.615,-0.121,,,,,5,pendiente,,,,2026-12-01 11:10,,notstarted,b13533309,,si,1.615,bot,NO,,A,1.666,,-0.874,0.976
