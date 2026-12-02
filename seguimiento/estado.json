@@ -332,7 +332,6 @@
   "sin_cuota_caliente": 10
  },
  "textos": {
-  "elite:755": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 20:55\n\u2705 MUCHA G.\nvs Natkaniec M.\n\n\ud83d\udcb0 APUESTA si BetCris \u2265 1.61\n\u274c menos de 1.61 \u2192 no apostar\n\n\ud83d\udcc8 el Elo le ve 15 puntos mejor que la casa\nSofascore: 1.61 (favorito)\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
   "tt:2093": "\ud83d\udd25 PICK TT CUP \u00b7 21:35\n\u2705 HONS D.\nvs Motacek T.\n\n\ud83d\udcb0 Se apuesta con cuota \u2265 1.83\n\ud83d\udfe2 la cuota llega \u00b7 \ud83d\udd34 no llega \u00b7 \u26aa sin cuota\n\u21a9\ufe0f Si sale \u26aa, responde con tu cuota de BetCris\n\nProb. 55% \u00b7 ya ha jugado 4 hoy, rival a\u00fan no\n\ud83e\uddea Seguimiento",
   "elite:756": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 21:40\n\u2705 GESIARZ P.\nvs Natkaniec M.\n\n\ud83d\udcb0 APUESTA si BetCris \u2265 1.73\n\u274c menos de 1.73 \u2192 no apostar\n\n\ud83d\udcc8 el Elo le ve 9 puntos mejor que la casa\nSofascore: 1.73 (favorito)\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
   "elite:757": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 21:40\n\u2705 MLYNARSKI F.\nvs Kolek M.\n\n\ud83d\udcb0 APUESTA si BetCris \u2265 1.53\n\u274c menos de 1.53 \u2192 no apostar\n\n\ud83d\udcc8 el Elo le ve 15 puntos mejor que la casa\nSofascore: 1.53 (favorito)\n\u21a9\ufe0f Responde con tu cuota de BetCris para apuntarla\n\ud83e\uddea Seguimiento \u00b7 sin dinero hasta confirmarlo",
@@ -631,9 +630,10 @@
   "tt:2298": "\ud83d\udd25 PICK TT CUP \u00b7 20:15\n\u2705 SARGANEK D.\nvs Zaskodny M.\n\n\ud83d\udcb0 Cuota del bot 1.91 \u00b7 m\u00ednimo 1.79\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "elite:967": "\ud83c\uddf5\ud83c\uddf1 PICK ELITE SERIES \u00b7 11:40\n\u2705 POLINIEWICZ G.\nvs Kapik K.\n\n\ud83d\udcb0 Cuota del bot 2.50 \u00b7 m\u00ednimo 1.96\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
   "lp:320": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 13:30\n\u2705 PARIL O.\nvs Sedlacek M.\n\n\ud83d\udcb0 Cuota del bot 2.62 \u00b7 m\u00ednimo 1.89\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 39% por encima de su valor\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
-  "lp:321": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 13:30\n\u2705 PARHOMENKO D.\nvs Postelt V.\n\n\ud83d\udcb0 Cuota del bot 2.10 \u00b7 m\u00ednimo 1.62\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 30% por encima de su valor\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
+  "lp:321": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 13:30\n\u2705 PARHOMENKO D.\nvs Postelt V.\n\n\ud83d\udcb0 Cuota del bot 2.10 \u00b7 m\u00ednimo 1.62\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 30% por encima de su valor\n\ud83d\udd25 ya ha jugado 3 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield",
+  "lp:322": "\ud83c\udde8\ud83c\uddff PICK LIGA PRO \u00b7 14:00\n\u2705 PLACHY J.\nvs Postelt V.\n\n\ud83d\udcb0 Cuota del bot 3.40 \u00b7 m\u00ednimo 2.35\n\ud83d\udcc8 llega en mejor forma que el rival\n\ud83d\udc8e paga un 45% por encima de su valor\n\ud83d\udd25 ya ha jugado 4 hoy, rival a\u00fan no\n\n\u21a9\ufe0f Responde con tu cuota de BetCris para tu yield"
  },
- "latido": "2026-12-02 11:53",
+ "latido": "2026-12-02 12:06",
  "aviso_hist_15005": "2026-11-14 19:15",
  "aviso_hist_19041": "2026-11-14 19:15",
  "elite_a": "2026-11-25",
