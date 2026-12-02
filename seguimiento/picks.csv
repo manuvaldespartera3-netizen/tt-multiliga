@@ -1966,11 +1966,11 @@ TT Cup,tt,2026-12-02,18:35,FLOJO,Manhal Jr J.,Vana L.,0.485,2.06,2.27,2.68,,1.72
 Elite Series,elite,2026-12-02,18:35,APUESTA,Maduzia L.,Panczyk A.,0.366,2.73,3.0,3.55,,2.75,0.007,,,,2.375,6,perdido,0-3,-1,,2026-12-02 16:30,969,finished,b13543010,,si,2.75,bot,SI,-1,A,2.75,,1.579,-1.046
 TT Cup,tt,2026-12-02,18:50,APUESTA,Cerny J.,Sochor M.,0.623,1.61,1.77,2.09,,1.615,0.006,,,,2.0,1,ganado,3-2,0.61,,2026-12-02 16:45,,finished,b13542613,,si,1.615,bot,NO,0.61,A,1.5,,-2.357,-0.723
 Elite Series,elite,2026-12-02,18:55,APUESTA,Michalik J.,Lewczuk M.,0.591,1.69,1.86,2.2,,1.8,0.063,,,,1.8,3,ganado,3-2,0.8,,2026-12-02 16:50,,finished,b13543006,,si,1.8,bot,NO,0.8,A,1.8,,-0.681,2.741
-TT Cup,tt,2026-12-02,19:25,FLOJO,Nadvornik V.,Vanek P.,0.542,1.84,2.03,2.4,,1.727,-0.063,,,,,1,pendiente,,,,2026-12-02 17:24,,inprogress,b13542806,,si,1.727,bot,NO,,A,1.727,,-1.847,-2.145
+TT Cup,tt,2026-12-02,19:25,FLOJO,Nadvornik V.,Vanek P.,0.542,1.84,2.03,2.4,,1.727,-0.063,,,,2.75,1,ganado,3-1,0.73,,2026-12-02 17:24,,finished,b13542806,,si,1.727,bot,NO,0.73,A,1.727,,-1.847,-2.145
 Elite Series,elite,2026-12-02,19:35,SIN CUOTA,Idaczyk R.,Juszczyk K.,0.383,2.61,2.87,3.39,,,,,,,,5,pendiente,,,,2026-12-02 17:30,,notstarted,b13542735,,si,,,,,A,,,-0.268,-0.532
 TT Cup,tt,2026-12-02,19:00,SIN CUOTA,Arkadiusz W.,Patryk K.,0.437,2.29,2.52,2.97,,,,,,,,1,perdido,0-3,,,2026-12-02 17:34,,finished,b13544125,,si,,,,,A,,,-1.2,0.708
-Elite Series,elite,2026-12-02,19:40,FLOJO,Perzynski P.,Kujawa F.,0.665,1.5,1.65,1.95,,1.333,-0.113,,,,,4,pendiente,,,,2026-12-02 17:35,,notstarted,b13539439,,si,1.333,bot,NO,,A,1.333,,0.92,0.699
-Elite Series,elite,2026-12-02,19:45,SOSPECHOSO,Uniszewski M.,Lewczuk M.,0.472,2.12,2.33,2.76,,3.25,0.534,,,,,1,pendiente,,,,2026-12-02 17:40,,notstarted,b13542924,,si,3.25,bot,NO,,A,3.25,,-2.11,2.741
+Elite Series,elite,2026-12-02,19:40,FLOJO,Perzynski P.,Kujawa F.,0.665,1.5,1.65,1.95,,1.333,-0.113,,,,,4,pendiente,,,,2026-12-02 17:35,,inprogress,b13539439,,si,1.333,bot,NO,,A,1.333,,0.92,0.699
+Elite Series,elite,2026-12-02,19:45,SOSPECHOSO,Uniszewski M.,Lewczuk M.,0.472,2.12,2.33,2.76,,3.25,0.534,,,,,1,pendiente,,,,2026-12-02 17:40,,inprogress,b13542924,,si,3.25,bot,NO,,A,3.25,,-2.11,2.741
 TT Cup,tt,2026-12-02,20:10,FUERTE,Lasota L.,Raska M.,0.55,1.82,2.0,2.36,,2.1,0.155,,,,,2,pendiente,,,,2026-12-02 18:05,,notstarted,b13542325,,si,2.1,bot,NO,,A,2.1,,1.063,-0.018
 Elite Series,elite,2026-12-02,20:10,FLOJO,Michalik J.,Panczyk A.,0.39,2.56,2.82,3.33,,2.5,-0.024,,,,,4,pendiente,,,,2026-12-02 18:05,,notstarted,b13543071,,si,2.5,bot,NO,,A,1.666,,0.328,-1.046
 TT Cup,tt,2026-12-02,20:35,FLOJO,Martin J.,Hons D.,0.513,1.95,2.15,2.54,,1.833,-0.06,,,,,4,pendiente,,,,2026-12-02 18:30,,notstarted,b13542610,,si,1.833,bot,NO,,A,2.2,,-1.733,2.587
@@ -1983,3 +1983,5 @@ TT Cup,tt,2026-12-02,19:30,SIN CUOTA,Komorowicz J.,Rokita G.,0.534,1.87,2.06,2.4
 Elite Series,elite,2026-12-02,21:30,SIN CUOTA,Frank R.,Bartosik D.,0.363,2.76,3.03,3.59,,,,,,,,3,pendiente,,,,2026-12-02 19:25,,notstarted,b13541269,,si,,,,,A,,,-0.742,1.352
 Czech Liga Pro,lp,2026-12-02,21:30,FLOJO,Kolar V.,Cmerda O.,0.527,1.9,2.09,2.47,,1.833,-0.034,,,,,3,pendiente,,,,2026-12-02 19:25,,notstarted,b13538856,,si,1.833,bot,NO,,LP,1.833,,2.667,0.437
 Elite Series,elite,2026-12-02,20:00,SIN CUOTA,Pelka J.,Adach R.,0.453,2.21,2.43,2.87,,,,,,,,1,pendiente,,,,2026-12-02 19:27,,notstarted,b13544663,,si,,,,,A,,,-0.115,1.497
+TT Cup,tt,2026-12-02,21:45,APUESTA,Krupnik J.,Travnicek J.,0.5,2.0,2.2,2.6,,2.0,0.0,,,,,4,pendiente,,,,2026-12-02 19:40,,notstarted,b13542720,,si,2.0,bot,NO,,A,2.1,,-3.421,-2.23
+Elite Series,elite,2026-12-02,20:10,SIN CUOTA,Adamus M.,Strus P.,0.726,1.38,1.52,1.79,,,,,,,,1,pendiente,,,,2026-12-02 19:45,,notstarted,b13544696,,si,,,,,A,,,-0.874,-0.785
