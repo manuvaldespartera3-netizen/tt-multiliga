@@ -2110,9 +2110,9 @@ Elite Series,elite,2026-12-03,23:10,SIN CUOTA,Kurek P.,Bernacki L.,0.457,2.19,2.
 TT Cup,tt,2026-12-03,23:25,FLOJO,Vich L.,Hula O.,0.519,1.92,2.12,2.5,,1.8,-0.065,,,,1.4,1,perdido,1-3,-1,,2026-12-03 21:20,,finished,b13547380,,si,1.8,bot,NO,-1,A,2.25,,2.446,-3.319
 Elite Series,elite,2026-12-03,23:55,SIN CUOTA,Durak K.,Oracz L.,0.619,1.62,1.78,2.1,,,,,,,,4,ganado,3-1,,,2026-12-03 21:51,,finished,b13544611,,si,,,,,A,,,-1.502,-1.552
 Elite Series,elite,2026-12-03,22:20,SIN CUOTA,Bartosik D.,Zelezik J.,0.322,3.1,3.41,4.03,,,,,,,,7,perdido,2-3,,,2026-12-03 21:54,,finished,b13550178,,si,,,,,A,,,-0.923,0.795
-Czech Liga Pro,lp,2026-12-04,02:30,FUERTE,Ruzicka J.,Wagner R.,0.537,1.86,2.05,2.42,,2.1,0.128,,,,,1,pendiente,,,,2026-12-04 00:25,,notstarted,b13543620,,si,2.1,bot,NOCHE,,LP,2.1,,0.67,0.905
-Czech Liga Pro,lp,2026-12-04,02:30,FLOJO,Andrle T.,Bartunek R.,0.492,2.03,2.23,2.64,,1.615,-0.205,,,,,1,pendiente,,,,2026-12-04 00:25,,notstarted,b13543621,,si,1.615,bot,NOCHE,,LP,1.615,,-0.839,-0.764
-Czech Liga Pro,lp,2026-12-04,02:30,FUERTE,Sulava L.,Framberk J.,0.52,1.92,2.11,2.5,,2.25,0.171,,,,,1,pendiente,,,,2026-12-04 00:25,,notstarted,b13543791,,si,2.25,bot,NOCHE,,LP,2.25,,0.271,1.738
+Czech Liga Pro,lp,2026-12-04,02:30,FUERTE,Ruzicka J.,Wagner R.,0.537,1.86,2.05,2.42,,2.1,0.128,,,,,1,pendiente,,,,2026-12-04 00:25,,inprogress,b13543620,,si,2.1,bot,NOCHE,,LP,2.1,,0.67,0.905
+Czech Liga Pro,lp,2026-12-04,02:30,FLOJO,Andrle T.,Bartunek R.,0.492,2.03,2.23,2.64,,1.615,-0.205,,,,,1,pendiente,,,,2026-12-04 00:25,,inprogress,b13543621,,si,1.615,bot,NOCHE,,LP,1.615,,-0.839,-0.764
+Czech Liga Pro,lp,2026-12-04,02:30,FUERTE,Sulava L.,Framberk J.,0.52,1.92,2.11,2.5,,2.25,0.171,,,,,1,pendiente,,,,2026-12-04 00:25,,inprogress,b13543791,,si,2.25,bot,NOCHE,,LP,2.25,,0.271,1.738
 Elite Series,elite,2026-12-04,03:00,FLOJO,Bladziak K.,Brunner M.,0.267,3.75,4.13,4.88,,3.5,-0.067,,,,,1,pendiente,,,,2026-12-04 00:55,,notstarted,b13547669,,si,3.5,bot,NOCHE,,A,2.625,,0.852,-1.06
 Czech Liga Pro,lp,2026-12-04,03:00,FLOJO,Picek P.,Smrcek M.,0.458,2.18,2.4,2.84,,2.0,-0.084,,,,,1,pendiente,,,,2026-12-04 00:55,,notstarted,b13543642,,si,2.0,bot,NOCHE,,LP,2.1,,0.748,-1.881
 Czech Liga Pro,lp,2026-12-04,03:00,FUERTE,Pleskot J.,Hasmanda R.,0.494,2.02,2.23,2.63,,2.25,0.112,,,,,1,pendiente,,,,2026-12-04 00:55,,notstarted,b13543715,,si,2.25,bot,NOCHE,,LP,2.25,,1.741,0.693
@@ -2121,3 +2121,4 @@ Czech Liga Pro,lp,2026-12-04,03:30,FLOJO,Wagner R.,Huk M.,0.551,1.81,2.0,2.36,,1
 Czech Liga Pro,lp,2026-12-04,03:30,FLOJO,Bartunek R.,Kucirek O.,0.55,1.82,2.0,2.36,,1.8,-0.01,,,,,1,pendiente,,,,2026-12-04 01:25,,notstarted,b13543800,,si,1.8,bot,NOCHE,,LP,1.615,,-0.709,-0.701
 Elite Series,elite,2026-12-04,03:30,SIN CUOTA,Zelezik J.,Panczyk A.,0.448,2.23,2.46,2.9,,,,,,,,1,pendiente,,,,2026-12-04 02:03,,notstarted,b13544225,,si,,,NOCHE,,A,,,0.172,-0.043
 Elite Series,elite,2026-12-04,02:45,SIN CUOTA,Lebek M.,Tkocz M.,0.562,1.78,1.96,2.31,,,,,,,,1,pendiente,,,,2026-12-04 02:17,,notstarted,b13550895,,si,,,NOCHE,,A,,,0.03,0.567
+Czech Liga Pro,lp,2026-12-04,04:30,FLOJO,Klimenta M.,Huk M.,0.398,2.51,2.76,3.27,,1.8,-0.283,,,,,2,pendiente,,,,2026-12-04 02:25,,notstarted,b13543579,,si,1.8,bot,NOCHE,,LP,1.8,,0.552,2.587
