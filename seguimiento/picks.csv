@@ -2234,13 +2234,18 @@ Elite Series,elite,2026-12-05,06:00,SIN CUOTA,Adach R.,Koczyba M.,0.514,1.95,2.1
 Elite Series,elite,2026-12-05,07:10,SIN CUOTA,Adach R.,Goniowski P.,0.595,1.68,1.85,2.19,,,,,,,,4,ganado,3-0,,,2026-12-05 05:05,,finished,b13555786,,si,,,NOCHE,,A,,,-1.126,-1.346
 Elite Series,elite,2026-12-05,07:40,APUESTA,Cyrnek P.,Murawski M.,0.698,1.43,1.58,1.86,,1.5,0.047,,,,1.4,1,perdido,1-3,-1,,2026-12-05 05:35,,finished,b13552562,,si,1.5,bot,NOCHE,,A,1.5,,0.029,0.296
 Elite Series,elite,2026-12-05,07:40,FUERTE,Jesiek J.,Wieczerzak J.,0.46,2.17,2.39,2.82,,2.625,0.208,,,,2.625,1,perdido,1-3,-1,,2026-12-05 05:35,,finished,b13552714,,si,2.625,bot,NOCHE,,A,2.625,,1.495,-1.338
-Elite Series,elite,2026-12-05,08:05,FLOJO,Lojtek T.,Szostok S.,0.309,3.23,3.56,4.2,,3.0,-0.072,,,,,1,pendiente,,,,2026-12-05 06:01,,inprogress,b13552760,,si,3.0,bot,NO,,A,3.0,,-2.427,0.151
-Elite Series,elite,2026-12-05,08:05,FLOJO,Wiecek A.,Michna D.,0.566,1.77,1.94,2.3,,1.533,-0.132,,,,,1,pendiente,,,,2026-12-05 06:04,,inprogress,b13552453,,si,1.533,bot,NO,,A,1.533,,1.606,1.079
-Elite Series,elite,2026-12-05,08:30,FUERTE,Petas K.,Murawski M.,0.621,1.61,1.77,2.09,,1.909,0.185,,,,,1,pendiente,,,,2026-12-05 06:25,,notstarted,b13552422,,si,1.909,bot,NO,,A,1.909,,0.317,0.296
+Elite Series,elite,2026-12-05,08:05,FLOJO,Lojtek T.,Szostok S.,0.309,3.23,3.56,4.2,,3.0,-0.072,,,,3.5,1,ganado,3-2,2.0,,2026-12-05 06:01,,finished,b13552760,,si,3.0,bot,NO,2.0,A,3.0,,-2.427,0.151
+Elite Series,elite,2026-12-05,08:05,FLOJO,Wiecek A.,Michna D.,0.566,1.77,1.94,2.3,,1.533,-0.132,,,,1.533,1,ganado,3-2,0.53,,2026-12-05 06:04,,finished,b13552453,,si,1.533,bot,NO,0.53,A,1.533,,1.606,1.079
+Elite Series,elite,2026-12-05,08:30,FUERTE,Petas K.,Murawski M.,0.621,1.61,1.77,2.09,,1.909,0.185,,,,,1,pendiente,,,,2026-12-05 06:25,,inprogress,b13552422,,si,1.909,bot,NO,,A,1.909,,0.317,0.296
 TT Cup,tt,2026-12-05,09:25,FUERTE,Kulisek M.,Nadvornik V.,0.449,2.22,2.45,2.89,,2.75,0.236,,,,,1,pendiente,,,,2026-12-05 07:20,,notstarted,b13555238,,si,2.75,bot,NO,,A,3.4,,0.207,-2.783
 Elite Series,elite,2026-12-05,08:00,SIN CUOTA,Wos A.,Adamiak G.,0.656,1.52,1.68,1.98,,,,,,,,1,perdido,1-3,,,2026-12-05 07:32,,finished,b13557071,,si,,,,,A,,,-1.826,-1.239
-Elite Series,elite,2026-12-05,08:05,SIN CUOTA,Piecowski M.,Adamus M.,0.406,2.46,2.71,3.2,,,,,,,,1,pendiente,,,,2026-12-05 07:36,,notstarted,b13557081,,si,,,,,A,,,-1.297,-2.855
+Elite Series,elite,2026-12-05,08:05,SIN CUOTA,Piecowski M.,Adamus M.,0.406,2.46,2.71,3.2,,,,,,,,1,ganado,3-1,,,2026-12-05 07:36,,finished,b13557081,,si,,,,,A,,,-1.297,-2.855
 Elite Series,elite,2026-12-05,08:25,SIN CUOTA,Goniowski P.,Koczyba M.,0.35,2.86,3.15,3.72,,,,,,,,1,pendiente,,,,2026-12-05 08:04,,notstarted,b13557120,,si,,,,,A,,,-1.262,-2.375
 TT Cup,tt,2026-12-05,10:10,FLOJO,Precek E.,Velky Jr D.,0.491,2.04,2.24,2.65,,1.909,-0.064,,,,,1,pendiente,,,,2026-12-05 08:05,,notstarted,b13556153,,si,1.909,bot,NO,,A,1.909,,-1.506,0.702
 TT Cup,tt,2026-12-05,10:15,FLOJO,Veliiev A.,Krupnik J.,0.628,1.59,1.75,2.07,,1.5,-0.058,,,,,1,pendiente,,,,2026-12-05 08:11,,notstarted,b13556162,,si,1.5,bot,NO,,A,1.5,,-1.788,1.323
 TT Cup,tt,2026-12-05,10:25,FUERTE,Kulisek M.,Vesecky D.,0.421,2.37,2.61,3.09,,2.75,0.158,,,,,1,pendiente,,,,2026-12-05 08:20,,notstarted,b13556155,,si,2.75,bot,NO,,A,3.4,,0.207,1.794
+Czech Liga Pro,lp,2026-12-05,10:30,APUESTA,Novotny L.,Hruska Sr V.,0.597,1.68,1.84,2.18,,1.833,0.094,,,,,1,pendiente,,,,2026-12-05 08:25,,notstarted,b13552810,,si,1.833,bot,NO,,LP,1.8,,-0.093,0.613
+Czech Liga Pro,lp,2026-12-05,10:30,FUERTE,Klement M.,Pusch F.,0.508,1.97,2.16,2.56,,2.2,0.118,,,,,1,pendiente,,,,2026-12-05 08:25,,notstarted,b13552905,,si,2.2,bot,NO,,LP,1.909,,-0.944,0.514
+Czech Liga Pro,lp,2026-12-05,10:30,FLOJO,Virag A.,Zurek F.,0.494,2.02,2.23,2.63,,1.8,-0.111,,,,,1,pendiente,,,,2026-12-05 08:25,,notstarted,b13552907,,si,1.8,bot,NO,,LP,1.8,,0.638,2.654
+Czech Liga Pro,lp,2026-12-05,10:30,APUESTA,Blejchar M.,Hrabec J.,0.391,2.56,2.82,3.33,,2.75,0.074,,,,,1,pendiente,,,,2026-12-05 08:25,,notstarted,b13553072,,si,2.75,bot,NO,,LP,2.75,,-2.13,-0.388
+TT Cup,tt,2026-12-05,10:35,APUESTA,Mastera M.,Rambousek J.,0.488,2.05,2.25,2.66,,2.2,0.074,,,,,1,pendiente,,,,2026-12-05 08:31,,notstarted,b13556179,,si,2.2,bot,NO,,A,2.2,,-1.6,1.4
