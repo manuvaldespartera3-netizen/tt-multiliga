@@ -2368,9 +2368,9 @@ TT Cup,tt,2026-12-06,12:10,FUERTE,Sobota M.,Sindler J.,0.443,2.26,2.49,2.94,,2.6
 TT Cup,tt,2026-12-06,12:15,APUESTA,Vitasek D.,Kleprlik K.,0.485,2.06,2.27,2.68,,2.1,0.02,,,,2.1,3,perdido,2-3,-1,,2026-12-06 10:10,,finished,b13560708,,si,2.1,bot,NO,-1,A,2.1,,-2.327,0.059
 Elite Series,elite,2026-12-06,10:45,SIN CUOTA,Szostok S.,Szymanski I.,0.616,1.62,1.78,2.11,,,,,,,,1,ganado,3-0,,,2026-12-06 10:18,,finished,b13561615,,si,,,,,A,,,-1.419,-1.997
 TT Cup,tt,2026-12-06,12:40,SIN CUOTA,Sobota M.,Sturma P.,0.446,2.24,2.47,2.92,,,,,,,,3,perdido,1-3,,,2026-12-06 10:35,,finished,b13561296,,si,,,,,A,,,-1.368,1.997
-TT Cup,tt,2026-12-06,12:45,APUESTA,Vitasek D.,Chaloupka F.,0.429,2.33,2.56,3.03,,2.5,0.072,,,,,3,anulado,,0,,2026-12-06 10:41,,inprogress,b13560688,,si,2.5,bot,NO,0,A,2.5,,-2.327,0.258
-Czech Liga Pro,lp,2026-12-06,13:00,FLOJO,Stolfa J.,Kapras K.,0.408,2.45,2.69,3.18,,2.1,-0.143,,,,,3,pendiente,,,,2026-12-06 10:55,,notstarted,b13559268,,si,2.1,bot,NO,,LP,2.1,,0.284,-0.988
-Czech Liga Pro,lp,2026-12-06,13:00,FLOJO,Heczko D.,Levicky J.,0.469,2.13,2.35,2.77,,2.1,-0.016,,,,,3,pendiente,,,,2026-12-06 10:55,,notstarted,b13559373,,si,2.1,bot,NO,,LP,2.1,,-0.17,-0.845
+TT Cup,tt,2026-12-06,12:45,APUESTA,Vitasek D.,Chaloupka F.,0.429,2.33,2.56,3.03,,2.5,0.072,,,,2.5,3,ganado,3-2,1.5,,2026-12-06 10:41,,finished,b13560688,,si,2.5,bot,NO,1.5,A,2.5,,-2.327,0.258
+Czech Liga Pro,lp,2026-12-06,13:00,FLOJO,Stolfa J.,Kapras K.,0.408,2.45,2.69,3.18,,2.1,-0.143,,,,,3,pendiente,,,,2026-12-06 10:55,,inprogress,b13559268,,si,2.1,bot,NO,,LP,2.1,,0.284,-0.988
+Czech Liga Pro,lp,2026-12-06,13:00,FLOJO,Heczko D.,Levicky J.,0.469,2.13,2.35,2.77,,2.1,-0.016,,,,,3,pendiente,,,,2026-12-06 10:55,,inprogress,b13559373,,si,2.1,bot,NO,,LP,2.1,,-0.17,-0.845
 Czech Liga Pro,lp,2026-12-06,13:30,APUESTA,Tuma D.,Brozhik K.,0.496,2.02,2.22,2.62,,2.2,0.092,,,,,4,pendiente,,,,2026-12-06 11:25,,notstarted,b13559132,,si,2.2,bot,NO,,LP,2.2,,-2.278,-2.839
 Czech Liga Pro,lp,2026-12-06,13:30,SIN CUOTA,Byrtus S.,Becak M.,0.589,1.7,1.87,2.21,,,,,,,,3,pendiente,,,,2026-12-06 11:25,,notstarted,b13561334,,si,,,,,LP,,,2.094,1.188
 Czech Liga Pro,lp,2026-12-06,14:00,FLOJO,Stolfa J.,Brozhik K.,0.582,1.72,1.89,2.23,,1.533,-0.108,,,,,3,pendiente,,,,2026-12-06 11:55,,notstarted,b13559205,,si,1.533,bot,NO,,LP,1.533,,0.284,-2.839
