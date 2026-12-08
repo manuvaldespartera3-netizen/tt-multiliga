@@ -2581,7 +2581,7 @@ Elite Series,elite,2026-12-08,08:05,SOSPECHOSO,Sklensky M.,Olejnik M.,0.645,1.55
 Elite Series,elite,2026-12-08,08:05,FLOJO,Ruszkiewicz A.,Glanowski W.,0.587,1.7,1.87,2.21,,1.533,-0.1,,,,1.363,1,ganado,3-1,0.53,,2026-12-08 06:00,,finished,b13566110,,si,1.533,bot,NO,0.53,A,1.533,,0.098,-0.203
 Elite Series,elite,2026-12-08,07:35,SIN CUOTA,Kosmal D.,Minda M.,0.67,1.49,1.64,1.94,,,,,,,,1,ganado,3-2,,,2026-12-08 07:07,,finished,b13570132,,si,,,NOCHE,,A,,,-0.223,-1.225
 Elite Series,elite,2026-12-08,07:40,SIN CUOTA,Warpas B.,Piecowski M.,0.615,1.63,1.79,2.11,,,,,,,,1,ganado,3-1,,,2026-12-08 07:11,,finished,b13570145,,si,,,NOCHE,,A,,,1.634,0.703
-TT Cup,tt,2026-12-08,09:25,FLOJO,Benes P.,Kocab J.,0.516,1.94,2.13,2.52,,1.727,-0.109,,,,,1,pendiente,,,,2026-12-08 07:20,,inprogress,b13569130,,si,1.727,bot,NO,,A,1.727,,2.153,-0.713
+TT Cup,tt,2026-12-08,09:25,FLOJO,Benes P.,Kocab J.,0.516,1.94,2.13,2.52,,1.727,-0.109,,,,1.727,1,perdido,1-3,-1,,2026-12-08 07:20,,finished,b13569130,,si,1.727,bot,NO,-1,A,1.727,,2.153,-0.713
 Elite Series,elite,2026-12-08,08:00,SIN CUOTA,Sobel A.,Krcil F.,0.622,1.61,1.77,2.09,,,,,,,,1,ganado,3-1,,,2026-12-08 07:27,,finished,b13570174,,si,,,,,A,,,-1.126,0.366
 Elite Series,elite,2026-12-08,08:00,SIN CUOTA,Cesarz M.,Lebek M.,0.264,3.79,4.16,4.92,,,,,,,,1,perdido,1-3,,,2026-12-08 07:27,,finished,b13570175,,si,,,,,A,,,1.351,-0.694
 Elite Series,elite,2026-12-08,08:05,SIN CUOTA,Klocek K.,Ptak W.,0.368,2.72,2.99,3.53,,,,,,,,1,ganado,3-1,,,2026-12-08 07:27,,finished,b13570173,,si,,,,,A,,,-0.321,-2.103
@@ -2598,3 +2598,5 @@ Czech Liga Pro,lp,2026-12-08,10:30,FLOJO,Schneeberger A.,Kocian V.,0.641,1.56,1.
 TT Cup,tt,2026-12-08,10:55,FLOJO,Benes P.,Sochor D.,0.612,1.63,1.8,2.12,,1.4,-0.143,,,,,1,pendiente,,,,2026-12-08 08:51,,notstarted,b13569224,,si,1.4,bot,NO,,A,1.4,,2.153,2.985
 Elite Series,elite,2026-12-08,11:20,SIN CUOTA,Kosmal D.,Solilo D.,0.637,1.57,1.73,2.04,,,,,,,,3,pendiente,,,,2026-12-08 09:15,,notstarted,b13567934,,si,,,,,A,,,-0.255,-1.882
 TT Cup,tt,2026-12-08,11:25,FLOJO,Nadvornik V.,Kocab J.,0.564,1.77,1.95,2.3,,1.615,-0.089,,,,,1,pendiente,,,,2026-12-08 09:20,,notstarted,b13569159,,si,1.615,bot,NO,,A,1.615,,0.119,-0.713
+Elite Series,elite,2026-12-08,11:40,APUESTA,Sklensky M.,Kapik K.,0.681,1.47,1.62,1.91,,1.571,0.069,,,,,3,pendiente,,,,2026-12-08 09:35,,notstarted,b13565932,,si,1.571,bot,NO,,A,1.571,,-1.658,1.452
+Elite Series,elite,2026-12-08,11:45,SIN CUOTA,Sobel A.,Kolek M.,0.357,2.8,3.08,3.64,,,,,,,,3,pendiente,,,,2026-12-08 09:40,,notstarted,b13566317,,si,,,,,A,,,-1.205,0.971
