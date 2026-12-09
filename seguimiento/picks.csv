@@ -2730,9 +2730,9 @@ TT Cup,tt,2026-12-09,10:55,FLOJO,Cerny M.,Sochor D.,0.572,1.75,1.92,2.27,,1.333,
 TT Cup,tt,2026-12-09,11:25,APUESTA,Kocab J.,Nadvornik V.,0.445,2.25,2.47,2.92,,2.25,0.001,,,,2.25,1,ganado,3-2,1.25,,2026-12-09 09:20,,finished,b13574201,,si,2.25,bot,NO,1.25,A,2.25,,1.461,0.211
 Elite Series,elite,2026-12-09,11:45,SIN CUOTA,Zochniak J.,Sulkowski B.,0.625,1.6,1.76,2.08,,,,,,,,4,ganado,3-0,,,2026-12-09 09:40,,finished,b13571314,,si,,,,,A,,,1.315,0.336
 Elite Series,elite,2026-12-09,10:20,SIN CUOTA,Nowak J.,Baron M.,0.351,2.85,3.14,3.71,,,,,,,,1,ganado,3-0,,,2026-12-09 09:54,,finished,b13575326,,si,,,,,A,,,0.188,0.873
-Czech Liga Pro,lp,2026-12-09,12:00,APUESTA,Regner M.,Vejvoda V.,0.549,1.82,2.0,2.37,,1.833,0.006,,,,,2,anulado,,0,,2026-12-09 09:55,,inprogress,b13571222,,si,1.833,bot,NO,0,LP,1.8,,0.117,-2.483
-Czech Liga Pro,lp,2026-12-09,12:00,FLOJO,Dolezal V.,Kosar V.,0.437,2.29,2.52,2.97,,1.666,-0.272,,,,,2,pendiente,,,,2026-12-09 09:55,,inprogress,b13571341,,si,1.666,bot,NO,,LP,1.666,,-2.91,-0.087
-TT Cup,tt,2026-12-09,12:10,FUERTE,Zustina L.,Sindler J.,0.547,1.83,2.01,2.38,,2.1,0.149,,,,,2,pendiente,,,,2026-12-09 10:05,,notstarted,b13573709,,si,2.1,bot,NO,,A,2.0,,3.138,0.162
+Czech Liga Pro,lp,2026-12-09,12:00,APUESTA,Regner M.,Vejvoda V.,0.549,1.82,2.0,2.37,,1.833,0.006,,,,2.1,2,perdido,2-3,-1,,2026-12-09 09:55,,finished,b13571222,,si,1.833,bot,NO,-1,LP,1.8,,0.117,-2.483
+Czech Liga Pro,lp,2026-12-09,12:00,FLOJO,Dolezal V.,Kosar V.,0.437,2.29,2.52,2.97,,1.666,-0.272,,,,1.727,2,ganado,3-0,0.67,,2026-12-09 09:55,,finished,b13571341,,si,1.666,bot,NO,0.67,LP,1.666,,-2.91,-0.087
+TT Cup,tt,2026-12-09,12:10,FUERTE,Zustina L.,Sindler J.,0.547,1.83,2.01,2.38,,2.1,0.149,,,,,2,pendiente,,,,2026-12-09 10:05,,inprogress,b13573709,,si,2.1,bot,NO,,A,2.0,,3.138,0.162
 Elite Series,elite,2026-12-09,12:25,FLOJO,Wloczko K.,Kapik K.,0.524,1.91,2.1,2.48,,1.615,-0.154,,,,,5,pendiente,,,,2026-12-09 10:21,,notstarted,b13571623,,si,1.615,bot,NO,,A,1.833,,0.533,2.287
 TT Cup,tt,2026-12-09,12:40,SIN CUOTA,Zustina L.,Sturma P.,0.527,1.9,2.09,2.47,,,,,,,,3,pendiente,,,,2026-12-09 10:35,,notstarted,b13574986,,si,,,,,A,,,1.982,0.14
 TT Cup,tt,2026-12-09,11:00,SIN CUOTA,Radlo S.,Galus M.,0.44,2.27,2.5,2.96,,,,,,,,2,anulado,,0,,2026-12-09 10:37,,canceled,b13575451,,si,,,,,A,,,1.864,0.048
