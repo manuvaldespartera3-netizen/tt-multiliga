@@ -2727,7 +2727,7 @@ Czech Liga Pro,lp,2026-12-09,10:30,FLOJO,Pecka V.,Dolezal V.,0.595,1.68,1.85,2.1
 Czech Liga Pro,lp,2026-12-09,10:30,APUESTA,Prokupek J.,Varcl Jnr J.,0.582,1.72,1.89,2.23,,1.727,0.006,,,,1.363,1,perdido,1-3,-1,,2026-12-09 08:25,,finished,b13572388,,si,1.727,bot,NO,-1,LP,1.727,,-2.928,0.426
 Czech Liga Pro,lp,2026-12-09,10:30,FLOJO,Vavrecka R.,Volny M.,0.472,2.12,2.33,2.75,,1.909,-0.098,,,,1.909,1,perdido,2-3,-1,,2026-12-09 08:26,,finished,b13572355,,si,1.909,bot,NO,-1,LP,2.1,,0.934,1.361
 TT Cup,tt,2026-12-09,10:55,FLOJO,Cerny M.,Sochor D.,0.572,1.75,1.92,2.27,,1.333,-0.238,,,,1.333,1,ganado,3-1,0.33,,2026-12-09 08:50,,finished,b13574206,,si,1.333,bot,NO,0.33,A,1.333,,-0.75,-0.404
-TT Cup,tt,2026-12-09,11:25,APUESTA,Kocab J.,Nadvornik V.,0.445,2.25,2.47,2.92,,2.25,0.001,,,,,1,pendiente,,,,2026-12-09 09:20,,inprogress,b13574201,,si,2.25,bot,NO,,A,2.25,,1.461,0.211
+TT Cup,tt,2026-12-09,11:25,APUESTA,Kocab J.,Nadvornik V.,0.445,2.25,2.47,2.92,,2.25,0.001,,,,2.25,1,ganado,3-2,1.25,,2026-12-09 09:20,,finished,b13574201,,si,2.25,bot,NO,1.25,A,2.25,,1.461,0.211
 Elite Series,elite,2026-12-09,11:45,SIN CUOTA,Zochniak J.,Sulkowski B.,0.625,1.6,1.76,2.08,,,,,,,,4,pendiente,,,,2026-12-09 09:40,,notstarted,b13571314,,si,,,,,A,,,1.315,0.336
 Elite Series,elite,2026-12-09,10:20,SIN CUOTA,Nowak J.,Baron M.,0.351,2.85,3.14,3.71,,,,,,,,1,pendiente,,,,2026-12-09 09:54,,notstarted,b13575326,,si,,,,,A,,,0.188,0.873
 Czech Liga Pro,lp,2026-12-09,12:00,APUESTA,Regner M.,Vejvoda V.,0.549,1.82,2.0,2.37,,1.833,0.006,,,,,2,pendiente,,,,2026-12-09 09:55,,notstarted,b13571222,,si,1.833,bot,NO,,LP,1.8,,0.117,-2.483
@@ -2735,7 +2735,7 @@ Czech Liga Pro,lp,2026-12-09,12:00,FLOJO,Dolezal V.,Kosar V.,0.437,2.29,2.52,2.9
 TT Cup,tt,2026-12-09,12:10,FUERTE,Zustina L.,Sindler J.,0.547,1.83,2.01,2.38,,2.1,0.149,,,,,2,pendiente,,,,2026-12-09 10:05,,notstarted,b13573709,,si,2.1,bot,NO,,A,2.0,,3.138,0.162
 Elite Series,elite,2026-12-09,12:25,FLOJO,Wloczko K.,Kapik K.,0.524,1.91,2.1,2.48,,1.615,-0.154,,,,,5,pendiente,,,,2026-12-09 10:21,,notstarted,b13571623,,si,1.615,bot,NO,,A,1.833,,0.533,2.287
 TT Cup,tt,2026-12-09,12:40,SIN CUOTA,Zustina L.,Sturma P.,0.527,1.9,2.09,2.47,,,,,,,,3,pendiente,,,,2026-12-09 10:35,,notstarted,b13574986,,si,,,,,A,,,1.982,0.14
-TT Cup,tt,2026-12-09,11:00,SIN CUOTA,Radlo S.,Galus M.,0.44,2.27,2.5,2.96,,,,,,,,2,pendiente,,,,2026-12-09 10:37,,notstarted,b13575451,,si,,,,,A,,,1.864,0.048
+TT Cup,tt,2026-12-09,11:00,SIN CUOTA,Radlo S.,Galus M.,0.44,2.27,2.5,2.96,,,,,,,,2,anulado,,0,,2026-12-09 10:37,,canceled,b13575451,,si,,,,,A,,,1.864,0.048
 TT Cup,tt,2026-12-09,12:45,FUERTE,Slavik L.,Lisztwan J.,0.44,2.27,2.5,2.95,,2.5,0.1,,,,,3,pendiente,,,,2026-12-09 10:40,,notstarted,b13574159,,si,2.5,bot,NO,,A,2.5,,-2.951,0.432
 Czech Liga Pro,lp,2026-12-09,13:00,FLOJO,Zika T.,Navedla M.,0.472,2.12,2.33,2.76,,1.833,-0.135,,,,,3,pendiente,,,,2026-12-09 10:55,,notstarted,b13571108,,si,1.833,bot,NO,,LP,1.666,,0.952,-0.31
 Czech Liga Pro,lp,2026-12-09,13:00,FLOJO,Vavrecka R.,Schwan J.,0.515,1.94,2.14,2.52,,1.444,-0.256,,,,,3,pendiente,,,,2026-12-09 10:55,,notstarted,b13572156,,si,1.444,bot,NO,,LP,1.444,,-0.193,-1.74
@@ -2746,3 +2746,5 @@ Czech Liga Pro,lp,2026-12-09,13:30,FLOJO,Wawrosz P.,Polasek R.,0.482,2.08,2.28,2
 Czech Liga Pro,lp,2026-12-09,13:30,FUERTE,Bresky J.,Parhomenko D.,0.492,2.03,2.24,2.64,,2.5,0.229,,,,,3,pendiente,,,,2026-12-09 11:25,356,notstarted,b13572211,,si,2.5,bot,SI,,LP,2.375,,0.418,-1.905
 Czech Liga Pro,lp,2026-12-09,13:30,APUESTA,Stefek M.,Kosar V.,0.518,1.93,2.13,2.51,,2.0,0.035,,,,,3,pendiente,,,,2026-12-09 11:25,357,notstarted,b13572242,,si,2.0,bot,SI,,LP,1.8,,-0.051,-0.087
 Elite Series,elite,2026-12-09,13:40,FUERTE,Mlynarski F.,Kolodziej K.,0.383,2.61,2.87,3.39,,3.0,0.15,,,,,6,pendiente,,,,2026-12-09 11:35,,notstarted,b13571607,,si,3.0,bot,NO,,A,3.25,,-0.931,1.083
+TT Cup,tt,2026-12-09,13:45,FUERTE,Skvrna J.,Lisztwan J.,0.553,1.81,1.99,2.35,,2.1,0.161,,,,,4,pendiente,,,,2026-12-09 11:40,2419,notstarted,b13574154,,si,2.1,bot,SI,,A,2.1,,1.664,0.432
+Elite Series,elite,2026-12-09,12:55,SIN CUOTA,Solilo D.,Sulkowski B.,0.467,2.14,2.36,2.78,,,,,,,,4,pendiente,,,,2026-12-09 11:48,,notstarted,b13575705,,si,,,,,A,,,2.115,0.336
