@@ -2913,12 +2913,12 @@ Elite Series,elite,2026-12-10,18:35,SIN CUOTA,Mrugala B.,Strus P.,0.584,1.71,1.8
 Czech Liga Pro,lp,2026-12-10,20:30,APUESTA,Szotek D.,Dousek T.,0.469,2.13,2.34,2.77,,2.25,0.056,,,,2.0,2,perdido,1-3,-1,,2026-12-10 18:26,,finished,b13575519,,si,2.25,bot,NO,-1,LP,2.25,,-0.519,-1.516
 Elite Series,elite,2026-12-10,18:55,SIN CUOTA,Skorski M.,Rolak J.,0.549,1.82,2.0,2.37,,,,,,,,2,perdido,1-3,,,2026-12-10 18:28,,finished,b13581685,,si,,,,,A,,,-0.838,1.065
 Elite Series,elite,2026-12-10,20:45,SIN CUOTA,Fomin A.,Pyrek D.,0.628,1.59,1.75,2.07,,,,,,,,4,perdido,2-3,,,2026-12-10 18:40,,finished,b13577402,,si,,,,,A,,,0.062,0.702
-Czech Liga Pro,lp,2026-12-10,21:00,FUERTE,Blejchar M.,Levicky J.,0.535,1.87,2.06,2.43,,2.1,0.123,,,,,4,anulado,,0,,2026-12-10 18:55,,canceled,b13575765,,si,2.1,bot,NO,0,LP,2.25,,1.108,-2.622
-Czech Liga Pro,lp,2026-12-10,21:00,APUESTA,Sobisek M.,Bayer A.,0.46,2.17,2.39,2.83,,2.375,0.092,,,,,3,pendiente,,,,2026-12-10 18:55,,inprogress,b13576285,,si,2.375,bot,NO,,LP,2.5,,-0.877,-2.199
+Czech Liga Pro,lp,2026-12-10,21:00,FUERTE,Blejchar M.,Levicky J.,0.535,1.87,2.06,2.43,,2.1,0.123,,,,2.1,4,ganado,3-2,1.1,,2026-12-10 18:55,,finished,b13575765,,si,2.1,bot,NO,1.1,LP,2.25,,1.108,-2.622
+Czech Liga Pro,lp,2026-12-10,21:00,APUESTA,Sobisek M.,Bayer A.,0.46,2.17,2.39,2.83,,2.375,0.092,,,,2.375,3,perdido,2-3,-1,,2026-12-10 18:55,,finished,b13576285,,si,2.375,bot,NO,-1,LP,2.5,,-0.877,-2.199
 Elite Series,elite,2026-12-10,21:10,SIN CUOTA,Zmijewski A.,Molenda D.,0.316,3.17,3.49,4.12,,,,,,,,4,pendiente,,,,2026-12-10 19:05,,notstarted,b13576914,,si,,,,,A,,,1.699,2.023
-TT Cup,tt,2026-12-10,21:25,FLOJO,Zlamal J.,Strejc F.,0.6,1.67,1.83,2.17,,1.444,-0.134,,,,,1,pendiente,,,,2026-12-10 19:20,,notstarted,b13579520,,si,1.444,bot,NO,,A,1.3,,-0.408,-0.667
-Czech Liga Pro,lp,2026-12-10,21:30,FUERTE,Szotek D.,Polasek R.,0.49,2.04,2.25,2.66,,2.25,0.101,,,,,3,pendiente,,,,2026-12-10 19:25,,notstarted,b13575911,,si,2.25,bot,NO,,LP,2.375,,-0.476,2.297
-Czech Liga Pro,lp,2026-12-10,21:30,APUESTA,Cermak V.,Tuma D.,0.441,2.27,2.49,2.95,,2.375,0.048,,,,,4,pendiente,,,,2026-12-10 19:25,,notstarted,b13576270,,si,2.375,bot,NO,,LP,2.75,,-0.258,-0.162
+TT Cup,tt,2026-12-10,21:25,FLOJO,Zlamal J.,Strejc F.,0.6,1.67,1.83,2.17,,1.444,-0.134,,,,,1,pendiente,,,,2026-12-10 19:20,,inprogress,b13579520,,si,1.444,bot,NO,,A,1.3,,-0.408,-0.667
+Czech Liga Pro,lp,2026-12-10,21:30,FUERTE,Szotek D.,Polasek R.,0.49,2.04,2.25,2.66,,2.25,0.101,,,,,3,pendiente,,,,2026-12-10 19:25,,inprogress,b13575911,,si,2.25,bot,NO,,LP,2.375,,-0.476,2.297
+Czech Liga Pro,lp,2026-12-10,21:30,APUESTA,Cermak V.,Tuma D.,0.441,2.27,2.49,2.95,,2.375,0.048,,,,,4,pendiente,,,,2026-12-10 19:25,,finished,b13576270,,si,2.375,bot,NO,,LP,2.75,,-0.258,-0.162
 Elite Series,elite,2026-12-10,20:00,SIN CUOTA,Adamus K.,Adach R.,0.454,2.2,2.42,2.86,,,,,,,,1,ganado,3-2,,,2026-12-10 19:31,,finished,b13581898,,si,,,,,A,,,-0.313,-4.076
 TT Cup,tt,2026-12-10,21:55,FLOJO,Vorisek T.,Strejc F.,0.445,2.25,2.47,2.92,,2.1,-0.066,,,,,4,pendiente,,,,2026-12-10 19:50,,notstarted,b13579718,,si,2.1,bot,NO,,A,2.1,,-1.273,-0.667
 Elite Series,elite,2026-12-10,21:55,SIN CUOTA,Zmijewski A.,Pyrek D.,0.64,1.56,1.72,2.03,,,,,,,,4,pendiente,,,,2026-12-10 19:50,,notstarted,b13576912,,si,,,,,A,,,1.699,0.702
@@ -2935,3 +2935,4 @@ TT Cup,tt,2026-12-10,22:35,FUERTE,Krcil T.,Vosyka L.,0.51,1.96,2.16,2.55,,2.2,0.
 TT Cup,tt,2026-12-10,22:50,FLOJO,Vyskocil Z.,Dusek Z.,0.464,2.15,2.37,2.8,,1.533,-0.289,,,,,1,pendiente,,,,2026-12-10 20:45,,notstarted,b13579937,,si,1.533,bot,NO,,A,1.533,,0.846,0.657
 TT Cup,tt,2026-12-10,22:50,SIN CUOTA,Vyskocil Z.,Hula O.,0.552,1.81,1.99,2.36,,,,,,,,1,pendiente,,,,2026-12-10 20:45,,notstarted,b13581965,,si,,,,,A,,,0.846,-2.721
 Elite Series,elite,2026-12-10,23:05,SIN CUOTA,Rolak J.,Szlubowski D.,0.365,2.74,3.01,3.56,,,,,,,,3,pendiente,,,,2026-12-10 21:00,,notstarted,b13575571,,si,,,,,A,,,0.874,4.895
+TT Cup,tt,2026-12-10,23:25,SOSPECHOSO,Stusek M.,Strejc F.,0.529,1.89,2.08,2.46,,2.625,0.389,,,,,2,pendiente,,,,2026-12-10 21:20,,notstarted,b13579680,,si,2.625,bot,NO,,A,1.909,,0.453,-0.667
