@@ -2845,8 +2845,8 @@ Elite Series,elite,2026-12-10,07:35,SIN CUOTA,Zochniak J.,Solilo D.,0.649,1.54,1
 Elite Series,elite,2026-12-10,07:40,SIN CUOTA,Wisniewski B.,Warpas B.,0.466,2.15,2.36,2.79,,,,,,,,1,ganado,3-0,,,2026-12-10 07:11,,finished,b13579227,,si,,,NOCHE,,A,,,-1.236,1.955
 Elite Series,elite,2026-12-10,08:00,SIN CUOTA,Sulkowski B.,Myszewski A.,0.569,1.76,1.93,2.28,,,,,,,,1,perdido,2-3,,,2026-12-10 07:33,,finished,b13579313,,si,,,,,A,,,-0.63,-0.83
 Elite Series,elite,2026-12-10,08:05,SIN CUOTA,Klocek K.,Wrobel D.,0.456,2.19,2.41,2.85,,,,,,,,1,perdido,0-3,,,2026-12-10 07:38,,finished,b13579336,,si,,,,,A,,,1.581,-0.795
-TT Cup,tt,2026-12-10,10:10,APUESTA,Jokiel P.,Volny J.,0.566,1.77,1.94,2.29,,1.909,0.081,,,,,1,pendiente,,,,2026-12-10 08:05,,notstarted,b13578123,,si,1.909,bot,NO,,A,3.25,,-1.659,-0.267
-TT Cup,tt,2026-12-10,10:15,FLOJO,Mrowetz B.,Kindl T.,0.578,1.73,1.9,2.25,,1.666,-0.038,,,,,1,pendiente,,,,2026-12-10 08:11,,notstarted,b13578025,,si,1.666,bot,NO,,A,1.666,,1.967,-0.224
+TT Cup,tt,2026-12-10,10:10,APUESTA,Jokiel P.,Volny J.,0.566,1.77,1.94,2.29,,1.909,0.081,,,,,1,pendiente,,,,2026-12-10 08:05,,inprogress,b13578123,,si,1.909,bot,NO,,A,3.25,,-1.659,-0.267
+TT Cup,tt,2026-12-10,10:15,FLOJO,Mrowetz B.,Kindl T.,0.578,1.73,1.9,2.25,,1.666,-0.038,,,,,1,pendiente,,,,2026-12-10 08:11,,inprogress,b13578025,,si,1.666,bot,NO,,A,1.666,,1.967,-0.224
 Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Hejl Jnr P.,Blejchar M.,0.492,2.03,2.24,2.64,,1.5,-0.263,,,,,1,pendiente,,,,2026-12-10 08:26,,notstarted,b13575767,,si,1.5,bot,NO,,LP,1.5,,0.187,-2.286
 Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Havlicek V.,Hruska Sr V.,0.543,1.84,2.03,2.39,,1.666,-0.096,,,,,1,pendiente,,,,2026-12-10 08:26,,notstarted,b13576139,,si,1.666,bot,NO,,LP,1.666,,-0.23,0.993
 Czech Liga Pro,lp,2026-12-10,10:30,SOSPECHOSO,Kasnik S.,Urbaniec R.,0.437,2.29,2.52,2.98,,3.75,0.638,,,,,1,pendiente,,,,2026-12-10 08:26,,notstarted,b13576170,,si,3.75,bot,NO,,LP,2.375,,-3.479,2.117
@@ -2856,3 +2856,4 @@ Elite Series,elite,2026-12-10,11:00,SIN CUOTA,Kotwica D.,Adamus M.,0.614,1.63,1.
 TT Cup,tt,2026-12-10,11:25,FLOJO,Kocab J.,Vonasek J.,0.601,1.66,1.83,2.16,,1.533,-0.078,,,,,1,pendiente,,,,2026-12-10 09:20,,notstarted,b13578134,,si,1.533,bot,NO,,A,1.285,,1.264,0.342
 Elite Series,elite,2026-12-10,10:20,SIN CUOTA,Oracz L.,Sokolowski O.,0.552,1.81,1.99,2.36,,,,,,,,1,pendiente,,,,2026-12-10 09:54,,notstarted,b13579678,,si,,,,,A,,,-1.285,-1.6
 Czech Liga Pro,lp,2026-12-10,12:00,FUERTE,Vejvoda V.,Dolejsi S.,0.44,2.27,2.5,2.95,,2.75,0.211,,,,,2,pendiente,,,,2026-12-10 09:55,,notstarted,b13575744,,si,2.75,bot,NO,,LP,2.375,,-1.346,-0.763
+TT Cup,tt,2026-12-10,12:10,FLOJO,Volny J.,Drozd A.,0.435,2.3,2.53,2.99,,2.0,-0.13,,,,,2,pendiente,,,,2026-12-10 10:05,,notstarted,b13578138,,si,2.0,bot,NO,,A,1.833,,1.81,0.214
