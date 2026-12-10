@@ -2847,9 +2847,9 @@ Elite Series,elite,2026-12-10,08:00,SIN CUOTA,Sulkowski B.,Myszewski A.,0.569,1.
 Elite Series,elite,2026-12-10,08:05,SIN CUOTA,Klocek K.,Wrobel D.,0.456,2.19,2.41,2.85,,,,,,,,1,perdido,0-3,,,2026-12-10 07:38,,finished,b13579336,,si,,,,,A,,,1.581,-0.795
 TT Cup,tt,2026-12-10,10:10,APUESTA,Jokiel P.,Volny J.,0.566,1.77,1.94,2.29,,1.909,0.081,,,,2.0,1,ganado,3-1,0.91,,2026-12-10 08:05,,finished,b13578123,,si,1.909,bot,NO,0.91,A,3.25,,-1.659,-0.267
 TT Cup,tt,2026-12-10,10:15,FLOJO,Mrowetz B.,Kindl T.,0.578,1.73,1.9,2.25,,1.666,-0.038,,,,1.833,1,ganado,3-1,0.67,,2026-12-10 08:11,,finished,b13578025,,si,1.666,bot,NO,0.67,A,1.666,,1.967,-0.224
-Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Hejl Jnr P.,Blejchar M.,0.492,2.03,2.24,2.64,,1.5,-0.263,,,,,1,pendiente,,,,2026-12-10 08:26,,inprogress,b13575767,,si,1.5,bot,NO,,LP,1.5,,0.187,-2.286
-Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Havlicek V.,Hruska Sr V.,0.543,1.84,2.03,2.39,,1.666,-0.096,,,,,1,pendiente,,,,2026-12-10 08:26,,inprogress,b13576139,,si,1.666,bot,NO,,LP,1.666,,-0.23,0.993
-Czech Liga Pro,lp,2026-12-10,10:30,SOSPECHOSO,Kasnik S.,Urbaniec R.,0.437,2.29,2.52,2.98,,3.75,0.638,,,,,1,pendiente,,,,2026-12-10 08:26,,inprogress,b13576170,,si,3.75,bot,NO,,LP,2.375,,-3.479,2.117
+Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Hejl Jnr P.,Blejchar M.,0.492,2.03,2.24,2.64,,1.5,-0.263,,,,1.833,1,perdido,2-3,-1,,2026-12-10 08:26,,finished,b13575767,,si,1.5,bot,NO,-1,LP,1.5,,0.187,-2.286
+Czech Liga Pro,lp,2026-12-10,10:30,FLOJO,Havlicek V.,Hruska Sr V.,0.543,1.84,2.03,2.39,,1.666,-0.096,,,,1.4,1,ganado,3-1,0.67,,2026-12-10 08:26,,finished,b13576139,,si,1.666,bot,NO,0.67,LP,1.666,,-0.23,0.993
+Czech Liga Pro,lp,2026-12-10,10:30,SOSPECHOSO,Kasnik S.,Urbaniec R.,0.437,2.29,2.52,2.98,,3.75,0.638,,,,3.0,1,perdido,1-3,-1,,2026-12-10 08:26,,finished,b13576170,,si,3.75,bot,NO,-1,LP,2.375,,-3.479,2.117
 Czech Liga Pro,lp,2026-12-10,10:30,SOSPECHOSO,Strnad 1961 J.,Vrabec M.,0.6,1.67,1.83,2.17,,2.375,0.425,,,,,1,pendiente,,,,2026-12-10 08:26,,inprogress,b13576209,,si,2.375,bot,NO,,LP,2.375,,2.299,0.668
 Elite Series,elite,2026-12-10,11:00,FLOJO,Staszczyk K.,Poliniewicz G.,0.513,1.95,2.15,2.54,,1.8,-0.077,,,,,4,pendiente,,,,2026-12-10 08:55,,notstarted,b13575617,,si,1.8,bot,NO,,A,1.571,,-1.504,0.269
 Elite Series,elite,2026-12-10,11:00,SIN CUOTA,Kotwica D.,Adamus M.,0.614,1.63,1.79,2.12,,,,,,,,3,pendiente,,,,2026-12-10 08:55,,notstarted,b13578620,,si,,,,,A,,,-1.063,0.01
