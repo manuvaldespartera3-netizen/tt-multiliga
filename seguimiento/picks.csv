@@ -2963,9 +2963,9 @@ TT Cup,tt,2026-12-11,11:25,APUESTA,Benak J.,Vesecky D.,0.561,1.78,1.96,2.32,,1.8
 TT Cup,tt,2026-12-11,11:45,FUERTE,Slavik L.,Benes R.,0.552,1.81,1.99,2.36,,2.0,0.103,,,,1.571,2,ganado,3-0,1.0,,2026-12-11 09:40,,finished,b13582807,,si,2.0,bot,NO,1.0,A,2.0,,0.593,-2.005
 Elite Series,elite,2026-12-11,11:45,SIN CUOTA,Czerwinski B.,Sulkowski K.,0.585,1.71,1.88,2.22,,,,,,,,3,ganado,3-1,,,2026-12-11 09:40,,finished,b13581509,,si,,,,,A,,,0.516,1.33
 TT Cup,tt,2026-12-11,10:00,SIN CUOTA,Chojnacki J.,Galus M.,0.409,2.45,2.69,3.18,,,,,,,,1,ganado,3-2,,,2026-12-11 09:45,,finished,b13584188,,si,,,,,A,,,0.329,1.737
-Czech Liga Pro,lp,2026-12-11,12:00,APUESTA,Dolezal V.,Trinta M.,0.519,1.93,2.12,2.5,,2.1,0.09,,,,,2,pendiente,,,,2026-12-11 09:55,,inprogress,b13579908,,si,2.1,bot,NO,,LP,2.1,,-0.537,-3.889
-Czech Liga Pro,lp,2026-12-11,12:00,APUESTA,Kasnik S.,Vejvoda V.,0.488,2.05,2.25,2.66,,2.1,0.025,,,,,5,pendiente,,,,2026-12-11 09:55,365,inprogress,b13580689,,si,2.1,bot,SI,,LP,1.727,,2.169,-2.106
-Elite Series,elite,2026-12-11,12:05,SIN CUOTA,Kolek M.,Lamperski J.,0.629,1.59,1.75,2.07,,,,,,,,4,pendiente,,,,2026-12-11 10:00,,notstarted,b13581367,,si,,,,,A,,,-1.886,1.077
+Czech Liga Pro,lp,2026-12-11,12:00,APUESTA,Dolezal V.,Trinta M.,0.519,1.93,2.12,2.5,,2.1,0.09,,,,1.727,2,ganado,3-2,1.1,,2026-12-11 09:55,,finished,b13579908,,si,2.1,bot,NO,1.1,LP,2.1,,-0.537,-3.889
+Czech Liga Pro,lp,2026-12-11,12:00,APUESTA,Kasnik S.,Vejvoda V.,0.488,2.05,2.25,2.66,,2.1,0.025,,,,2.1,5,perdido,1-3,-1,,2026-12-11 09:55,365,finished,b13580689,,si,2.1,bot,SI,-1,LP,1.727,,2.169,-2.106
+Elite Series,elite,2026-12-11,12:05,SIN CUOTA,Kolek M.,Lamperski J.,0.629,1.59,1.75,2.07,,,,,,,,4,ganado,3-0,,,2026-12-11 10:00,,finished,b13581367,,si,,,,,A,,,-1.886,1.077
 Elite Series,elite,2026-12-11,12:25,SOSPECHOSO,Kosowski J.,Kuzmicz J.,0.613,1.63,1.8,2.12,,3.4,1.083,,,,,4,pendiente,,,,2026-12-11 10:20,1006,notstarted,b13580256,,si,3.4,bot,SI,,A,2.0,,-0.228,-0.855
 Czech Liga Pro,lp,2026-12-11,12:30,FLOJO,Trefny J.,Bayer A.,0.357,2.8,3.08,3.64,,2.375,-0.152,,,,,4,pendiente,,,,2026-12-11 10:25,,notstarted,b13580657,,si,2.375,bot,NO,,LP,3.4,,-1.395,-2.107
 Elite Series,elite,2026-12-11,12:55,SIN CUOTA,Solilo D.,Sulkowski K.,0.613,1.63,1.79,2.12,,,,,,,,5,pendiente,,,,2026-12-11 10:50,,notstarted,b13581508,,si,,,,,A,,,-0.554,1.33
