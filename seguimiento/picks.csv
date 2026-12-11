@@ -2975,9 +2975,9 @@ Czech Liga Pro,lp,2026-12-11,13:30,SOSPECHOSO,Stefek M.,Trinta M.,0.559,1.79,1.9
 Czech Liga Pro,lp,2026-12-11,13:30,APUESTA,Trefny J.,Stolfa J.,0.456,2.2,2.41,2.85,,2.25,0.025,,,,2.2,4,ganado,3-0,1.25,,2026-12-11 11:25,,finished,b13580684,,si,2.25,bot,NO,1.25,LP,2.75,,-1.395,0.573
 Elite Series,elite,2026-12-11,13:45,SIN CUOTA,Lamperski J.,Sulkowski K.,0.605,1.65,1.82,2.15,,,,,,,,1,ganado,3-2,,,2026-12-11 11:40,,finished,b13581366,,si,,,,,A,,,0.088,1.33
 Czech Liga Pro,lp,2026-12-11,14:00,FLOJO,Ulrych M.,Trinta M.,0.575,1.74,1.91,2.26,,1.571,-0.097,,,,2.2,4,ganado,3-2,0.57,,2026-12-11 11:55,,finished,b13580679,,si,1.571,bot,NO,0.57,LP,1.833,,-0.806,-3.889
-Czech Liga Pro,lp,2026-12-11,14:30,FLOJO,Kasnik S.,Louda J.,0.448,2.23,2.45,2.9,,1.833,-0.179,,,,,6,pendiente,,,,2026-12-11 12:26,,inprogress,b13580697,,si,1.833,bot,NO,,LP,1.909,,1.065,2.487
-Czech Liga Pro,lp,2026-12-11,14:30,FUERTE,Revay R.,Vavrecka M.,0.516,1.94,2.13,2.52,,2.5,0.29,,,,,1,pendiente,,,,2026-12-11 12:27,,inprogress,b13580287,,si,2.5,bot,NO,,LP,2.1,,2.597,-2.638
-TT Cup,tt,2026-12-11,14:35,FUERTE,Chmelicek M.,Martin J.,0.518,1.93,2.12,2.51,,2.5,0.295,,,,,1,pendiente,,,,2026-12-11 12:31,,notstarted,b13583487,,si,2.5,bot,NO,,A,2.5,,0.865,-0.459
+Czech Liga Pro,lp,2026-12-11,14:30,FLOJO,Kasnik S.,Louda J.,0.448,2.23,2.45,2.9,,1.833,-0.179,,,,,6,anulado,,0,,2026-12-11 12:26,,inprogress,b13580697,,si,1.833,bot,NO,0,LP,1.909,,1.065,2.487
+Czech Liga Pro,lp,2026-12-11,14:30,FUERTE,Revay R.,Vavrecka M.,0.516,1.94,2.13,2.52,,2.5,0.29,,,,,1,anulado,,0,,2026-12-11 12:27,,inprogress,b13580287,,si,2.5,bot,NO,0,LP,2.1,,2.597,-2.638
+TT Cup,tt,2026-12-11,14:35,FUERTE,Chmelicek M.,Martin J.,0.518,1.93,2.12,2.51,,2.5,0.295,,,,,1,pendiente,,,,2026-12-11 12:31,,inprogress,b13583487,,si,2.5,bot,NO,,A,2.5,,0.865,-0.459
 TT Cup,tt,2026-12-11,14:50,FLOJO,Vojna D.,Koutnik V.,0.45,2.22,2.44,2.89,,1.727,-0.223,,,,,1,pendiente,,,,2026-12-11 12:45,,notstarted,b13583484,,si,1.727,bot,NO,,A,1.571,,-1.26,0.345
 TT Cup,tt,2026-12-11,15:25,FLOJO,Fiklik O.,Kral A.,0.52,1.92,2.12,2.5,,1.833,-0.048,,,,,1,pendiente,,,,2026-12-11 13:23,,notstarted,b13583483,,si,1.833,bot,NO,,A,1.833,,0.921,-2.048
 TT Cup,tt,2026-12-11,16:00,SIN CUOTA,Guzy K.,Szymanski M.,0.504,1.98,2.18,2.58,,,,,,,,1,pendiente,,,,2026-12-11 13:55,,notstarted,b13583683,,si,,,,,A,,,-1.274,0.236
