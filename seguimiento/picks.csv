@@ -3099,10 +3099,10 @@ Elite Series,elite,2026-12-12,17:00,SIN CUOTA,Malcher M.,Barton A.,0.697,1.43,1.
 TT Cup,tt,2026-12-12,17:10,FLOJO,Neuwirth Jnr J.,Dolezal M.,0.6,1.67,1.83,2.17,,1.4,-0.16,,,,1.444,3,ganado,3-2,0.4,,2026-12-12 15:05,,finished,b13588709,,si,1.4,bot,NO,0.4,A,1.3,,2.519,1.434
 Elite Series,elite,2026-12-12,17:10,SIN CUOTA,Pawlik C.,Panczyk A.,0.495,2.02,2.22,2.63,,,,,,,,5,ganado,3-2,,,2026-12-12 15:05,,finished,b13584978,,si,,,,,A,,,-0.778,-3.243
 Czech Liga Pro,lp,2026-12-12,17:00,FLOJO,Tuma D.,Sedlak M.,0.505,1.98,2.18,2.57,,1.833,-0.074,,,,,2,anulado,,0,,2026-12-12 15:12,,canceled,b13585126,,si,1.833,bot,NO,0,LP,2.1,,1.228,1.348
-Czech Liga Pro,lp,2026-12-12,17:30,APUESTA,Grohsgott J.,Havrda L.,0.461,2.17,2.39,2.82,,2.25,0.037,,,,,3,anulado,,0,,2026-12-12 15:25,,canceled,b13585193,,si,2.25,bot,NO,0,LP,2.625,,1.824,-0.845
+Czech Liga Pro,lp,2026-12-12,17:30,APUESTA,Grohsgott J.,Havrda L.,0.461,2.17,2.39,2.82,,2.25,0.037,,,,2.25,3,ganado,3-0,1.25,,2026-12-12 15:25,,finished,b13585193,,si,2.25,bot,NO,1.25,LP,2.625,,1.824,-0.845
 Elite Series,elite,2026-12-12,17:35,SIN CUOTA,Baran M.,Pyrek D.,0.479,2.09,2.3,2.71,,,,,,,,4,pendiente,,,,2026-12-12 15:30,,notstarted,b13584795,,si,,,,,A,,,1.054,0.52
-TT Cup,tt,2026-12-12,17:40,FLOJO,Neuwirth Jnr J.,Benesz R.,0.501,2.0,2.2,2.6,,1.727,-0.135,,,,,4,pendiente,,,,2026-12-12 15:37,,notstarted,b13588688,,si,1.727,bot,NO,,A,1.727,,2.608,1.406
-Elite Series,elite,2026-12-12,17:50,FLOJO,Oracz J.,Kocik T.,0.497,2.01,2.21,2.62,,1.571,-0.22,,,,,4,pendiente,,,,2026-12-12 15:45,,notstarted,b13588258,,si,1.571,bot,NO,,A,1.571,,-0.314,-1.407
+TT Cup,tt,2026-12-12,17:40,FLOJO,Neuwirth Jnr J.,Benesz R.,0.501,2.0,2.2,2.6,,1.727,-0.135,,,,1.666,4,ganado,3-1,0.73,,2026-12-12 15:37,,finished,b13588688,,si,1.727,bot,NO,0.73,A,1.727,,2.608,1.406
+Elite Series,elite,2026-12-12,17:50,FLOJO,Oracz J.,Kocik T.,0.497,2.01,2.21,2.62,,1.571,-0.22,,,,,4,pendiente,,,,2026-12-12 15:45,,inprogress,b13588258,,si,1.571,bot,NO,,A,1.571,,-0.314,-1.407
 Elite Series,elite,2026-12-12,18:00,SIN CUOTA,Natkaniec M.,Mucha G.,0.326,3.07,3.37,3.99,,,,,,,,5,pendiente,,,,2026-12-12 15:55,,notstarted,b13588257,,si,,,,,A,,,1.816,-0.843
 Czech Liga Pro,lp,2026-12-12,18:00,FLOJO,Hruska Sr V.,Havrda L.,0.622,1.61,1.77,2.09,,1.444,-0.102,,,,,4,pendiente,,,,2026-12-12 15:55,,notstarted,b13585153,,si,1.444,bot,NO,,LP,1.444,,0.246,-0.845
 Czech Liga Pro,lp,2026-12-12,18:00,FLOJO,Tuma D.,Vizek M.,0.45,2.22,2.44,2.89,,2.0,-0.1,,,,,2,anulado,,0,,2026-12-12 15:55,,canceled,b13585210,,si,2.0,bot,NO,0,LP,2.25,,1.228,1.23
