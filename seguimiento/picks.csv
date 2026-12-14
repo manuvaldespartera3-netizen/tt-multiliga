@@ -3357,12 +3357,12 @@ Elite Series,elite,2026-12-14,18:15,SIN CUOTA,Oracz L.,Szoltysek A.,0.672,1.49,1
 Elite Series,elite,2026-12-14,19:55,SIN CUOTA,Sokolowski O.,Sikora F.,0.689,1.45,1.6,1.89,,,,,,,,4,ganado,3-0,,,2026-12-14 17:50,,finished,b13594076,,si,,,,,A,,,-0.876,-0.795
 Elite Series,elite,2026-12-14,20:10,FLOJO,Krezel A.,Nocun Z.,0.384,2.61,2.87,3.39,,1.833,-0.297,,,,1.833,5,ganado,3-1,0.83,,2026-12-14 18:06,,finished,b13594778,,si,1.833,bot,NO,0.83,A,1.833,,-0.226,0.748
 Elite Series,elite,2026-12-14,20:25,SIN CUOTA,Panczyk A.,Gesiarz P.,0.598,1.67,1.84,2.17,,,,,,,,5,ganado,3-1,,,2026-12-14 18:20,,finished,b13594550,,si,,,,,A,,,0.519,-1.159
-Czech Liga Pro,lp,2026-12-14,20:30,FLOJO,Strnad 1964 J.,Sulava L.,0.53,1.89,2.08,2.45,,1.727,-0.085,,,,,4,pendiente,,,,2026-12-14 18:25,,inprogress,b13593439,,si,1.727,bot,NO,,LP,1.727,,0.675,0.288
-Czech Liga Pro,lp,2026-12-14,20:30,FLOJO,Volf M.,Postelt V.,0.521,1.92,2.11,2.49,,1.444,-0.247,,,,,3,pendiente,,,,2026-12-14 18:25,,inprogress,b13593849,,si,1.444,bot,NO,,LP,1.444,,1.531,1.675
-TT Cup,tt,2026-12-14,20:50,FLOJO,Rein T.,Kubat P.,0.487,2.05,2.26,2.67,,1.666,-0.188,,,,,2,pendiente,,,,2026-12-14 18:45,,notstarted,b13596943,,si,1.666,bot,NO,,A,1.5,,-1.545,-0.245
-TT Cup,tt,2026-12-14,20:55,APUESTA,Dvorak P.,Benes P.,0.594,1.68,1.85,2.19,,1.727,0.026,,,,,1,pendiente,,,,2026-12-14 18:50,,notstarted,b13596877,,si,1.727,bot,NO,,A,1.909,,-0.937,-0.439
+Czech Liga Pro,lp,2026-12-14,20:30,FLOJO,Strnad 1964 J.,Sulava L.,0.53,1.89,2.08,2.45,,1.727,-0.085,,,,1.727,4,ganado,3-1,0.73,,2026-12-14 18:25,,finished,b13593439,,si,1.727,bot,NO,0.73,LP,1.727,,0.675,0.288
+Czech Liga Pro,lp,2026-12-14,20:30,FLOJO,Volf M.,Postelt V.,0.521,1.92,2.11,2.49,,1.444,-0.247,,,,1.444,3,ganado,3-1,0.44,,2026-12-14 18:25,,finished,b13593849,,si,1.444,bot,NO,0.44,LP,1.444,,1.531,1.675
+TT Cup,tt,2026-12-14,20:50,FLOJO,Rein T.,Kubat P.,0.487,2.05,2.26,2.67,,1.666,-0.188,,,,,2,pendiente,,,,2026-12-14 18:45,,finished,b13596943,,si,1.666,bot,NO,,A,1.5,,-1.545,-0.245
+TT Cup,tt,2026-12-14,20:55,APUESTA,Dvorak P.,Benes P.,0.594,1.68,1.85,2.19,,1.727,0.026,,,,,1,pendiente,,,,2026-12-14 18:50,,inprogress,b13596877,,si,1.727,bot,NO,,A,1.909,,-0.937,-0.439
 Elite Series,elite,2026-12-14,19:20,SIN CUOTA,Oracz L.,Adamus M.,0.673,1.49,1.64,1.93,,,,,,,,5,perdido,1-3,,,2026-12-14 18:54,,finished,b13599244,,si,,,,,A,,,-2.127,2.085
-Czech Liga Pro,lp,2026-12-14,21:00,FLOJO,Volf M.,Dedek J.,0.489,2.04,2.25,2.66,,1.533,-0.25,,,,,3,pendiente,,,,2026-12-14 18:55,,notstarted,b13593835,,si,1.533,bot,NO,,LP,1.533,,1.531,-1.9
+Czech Liga Pro,lp,2026-12-14,21:00,FLOJO,Volf M.,Dedek J.,0.489,2.04,2.25,2.66,,1.533,-0.25,,,,,3,pendiente,,,,2026-12-14 18:55,,inprogress,b13593835,,si,1.533,bot,NO,,LP,1.533,,1.531,-1.9
 TT Cup,tt,2026-12-14,21:20,APUESTA,Rein T.,Krcil A.,0.457,2.19,2.41,2.85,,2.375,0.084,,,,,2,pendiente,,,,2026-12-14 19:16,,notstarted,b13597134,,si,2.375,bot,NO,,A,2.375,,-1.545,1.05
 Elite Series,elite,2026-12-14,19:45,SIN CUOTA,Szoltysek A.,Paszkiewicz M.,0.366,2.73,3.01,3.56,,,,,,,,1,ganado,3-0,,,2026-12-14 19:18,,finished,b13599325,,si,,,,,A,,,2.086,-2.003
 TT Cup,tt,2026-12-14,21:25,FUERTE,Kulisek M.,Hyza D.,0.445,2.25,2.47,2.92,,2.5,0.111,,,,,1,pendiente,,,,2026-12-14 19:20,,notstarted,b13596876,,si,2.5,bot,NO,,A,3.0,,-1.199,-0.178
@@ -3381,3 +3381,4 @@ Czech Liga Pro,lp,2026-12-14,22:30,FUERTE,Machander D.,Heczko M.,0.423,2.36,2.6,
 Czech Liga Pro,lp,2026-12-14,22:30,FUERTE,Dedek J.,Postelt V.,0.471,2.12,2.34,2.76,,2.625,0.236,,,,,1,pendiente,,,,2026-12-14 20:26,,notstarted,b13593982,,si,2.625,bot,NO,,LP,2.625,,-0.978,1.675
 TT Cup,tt,2026-12-14,22:35,FUERTE,Hons D.,Martin J.,0.492,2.03,2.24,2.64,,2.25,0.107,,,,,1,pendiente,,,,2026-12-14 20:30,,notstarted,b13596897,,si,2.25,bot,NO,,A,2.25,,-2.259,0.499
 Elite Series,elite,2026-12-14,21:10,SIN CUOTA,Marud G.,Adamus K.,0.602,1.66,1.83,2.16,,,,,,,,6,pendiente,,,,2026-12-14 20:42,,notstarted,b13600268,,si,,,,,A,,,1.348,3.467
+Elite Series,elite,2026-12-14,23:05,SIN CUOTA,Adamus M.,Juszczyk K.,0.375,2.67,2.93,3.47,,,,,,,,3,pendiente,,,,2026-12-14 21:00,,notstarted,b13594735,,si,,,,,A,,,0.776,-0.516
