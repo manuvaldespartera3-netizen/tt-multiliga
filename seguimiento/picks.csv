@@ -3448,11 +3448,11 @@ Elite Series,elite,2026-12-15,17:25,FLOJO,Tkaczyk H.,Pelczar D.,0.505,1.98,2.18,
 Czech Liga Pro,lp,2026-12-15,17:30,FLOJO,Chmela T.,Tomica D.,0.533,1.88,2.06,2.44,,1.8,-0.04,,,,1.666,3,ganado,3-2,0.8,,2026-12-15 15:25,,finished,b13597971,,si,1.8,bot,NO,0.8,LP,1.8,,1.797,-0.274
 TT Cup,tt,2026-12-15,17:40,FLOJO,Mrowetz B.,Kantor L.,0.613,1.63,1.79,2.12,,1.4,-0.141,,,,1.4,4,perdido,1-3,-1,,2026-12-15 15:35,,finished,b13603006,,si,1.4,bot,NO,-1,A,1.4,,0.821,-1.57
 TT Cup,tt,2026-12-15,17:50,FLOJO,Zahradka Z.,Balcar F.,0.483,2.07,2.28,2.69,,1.727,-0.166,,,,1.727,4,perdido,0-3,-1,,2026-12-15 15:45,,finished,b13602682,,si,1.727,bot,NO,-1,A,1.727,,-0.108,0.555
-Elite Series,elite,2026-12-15,18:00,SIN CUOTA,Vincenec O.,Jurowicz G.,0.616,1.62,1.79,2.11,,,,,,,,5,pendiente,,,,2026-12-15 15:55,,notstarted,b13603729,,si,,,,,A,,,0.035,0.758
-Czech Liga Pro,lp,2026-12-15,18:00,FLOJO,Navedla M.,Tomica D.,0.436,2.3,2.53,2.98,,2.1,-0.085,,,,,4,pendiente,,,,2026-12-15 15:55,,inprogress,b13601371,,si,2.1,bot,NO,,LP,2.1,,-2.074,-0.274
-TT Cup,tt,2026-12-15,18:10,FLOJO,Lasota L.,Molin T.,0.561,1.78,1.96,2.32,,1.727,-0.031,,,,,1,pendiente,,,,2026-12-15 16:07,,inprogress,b13602936,,si,1.727,bot,NO,,A,1.727,,0.25,-1.392
-TT Cup,tt,2026-12-15,18:15,FUERTE,Stusek D.,Baca J.,0.524,1.91,2.1,2.48,,2.2,0.152,,,,,1,pendiente,,,,2026-12-15 16:10,,notstarted,b13602728,,si,2.2,bot,NO,,A,2.2,,-1.808,0.673
-Elite Series,elite,2026-12-15,18:15,FUERTE,Marud G.,Pelczar D.,0.655,1.53,1.68,1.98,,1.833,0.201,,,,,6,pendiente,,,,2026-12-15 16:10,1021,notstarted,b13603121,,si,1.833,bot,SI,,A,1.5,,0.221,-1.561
+Elite Series,elite,2026-12-15,18:00,SIN CUOTA,Vincenec O.,Jurowicz G.,0.616,1.62,1.79,2.11,,,,,,,,5,perdido,0-3,,,2026-12-15 15:55,,finished,b13603729,,si,,,,,A,,,0.035,0.758
+Czech Liga Pro,lp,2026-12-15,18:00,FLOJO,Navedla M.,Tomica D.,0.436,2.3,2.53,2.98,,2.1,-0.085,,,,2.1,4,ganado,3-0,1.1,,2026-12-15 15:55,,finished,b13601371,,si,2.1,bot,NO,1.1,LP,2.1,,-2.074,-0.274
+TT Cup,tt,2026-12-15,18:10,FLOJO,Lasota L.,Molin T.,0.561,1.78,1.96,2.32,,1.727,-0.031,,,,1.615,1,ganado,3-0,0.73,,2026-12-15 16:07,,finished,b13602936,,si,1.727,bot,NO,0.73,A,1.727,,0.25,-1.392
+TT Cup,tt,2026-12-15,18:15,FUERTE,Stusek D.,Baca J.,0.524,1.91,2.1,2.48,,2.2,0.152,,,,,1,anulado,,0,,2026-12-15 16:10,,inprogress,b13602728,,si,2.2,bot,NO,0,A,2.2,,-1.808,0.673
+Elite Series,elite,2026-12-15,18:15,FUERTE,Marud G.,Pelczar D.,0.655,1.53,1.68,1.98,,1.833,0.201,,,,,6,pendiente,,,,2026-12-15 16:10,1021,inprogress,b13603121,,si,1.833,bot,SI,,A,1.5,,0.221,-1.561
 Czech Liga Pro,lp,2026-12-15,18:30,FLOJO,Vejvoda V.,Zuzanek J.,0.529,1.89,2.08,2.46,,1.727,-0.087,,,,,1,pendiente,,,,2026-12-15 16:25,,notstarted,b13597400,,si,1.727,bot,NO,,LP,1.615,,2.587,0.759
 Czech Liga Pro,lp,2026-12-15,18:30,SOSPECHOSO,Kulhanek T.,Pozarsky J.,0.449,2.23,2.45,2.89,,3.0,0.348,,,,,6,pendiente,,,,2026-12-15 16:25,378,notstarted,b13597773,,si,3.0,bot,SI,,LP,3.0,,0.874,0.571
 Czech Liga Pro,lp,2026-12-15,18:30,FLOJO,Urbaniec R.,Kolar V.,0.499,2.0,2.2,2.6,,1.615,-0.194,,,,,1,pendiente,,,,2026-12-15 16:25,,notstarted,b13597860,,si,1.615,bot,NO,,LP,1.615,,-0.908,1.396
@@ -3474,3 +3474,5 @@ Elite Series,elite,2026-12-15,18:25,SIN CUOTA,Sokolowski O.,Tkocz M.,0.452,2.21,
 Elite Series,elite,2026-12-15,20:05,FLOJO,Brud S.,Kesik G.,0.504,1.98,2.18,2.58,,1.615,-0.186,,,,,4,pendiente,,,,2026-12-15 18:00,,notstarted,b13598809,,si,1.615,bot,NO,,A,1.615,,0.051,1.25
 Elite Series,elite,2026-12-15,20:10,FUERTE,Tkaczyk H.,Szlubowski D.,0.329,3.04,3.34,3.95,,3.75,0.234,,,,,7,pendiente,,,,2026-12-15 18:05,,notstarted,b13603190,,si,3.75,bot,NO,,A,3.75,,0.553,2.973
 TT Cup,tt,2026-12-15,20:15,APUESTA,Baca J.,Sarganek D.,0.446,2.24,2.47,2.91,,2.375,0.059,,,,,2,pendiente,,,,2026-12-15 18:10,,notstarted,b13602839,,si,2.375,bot,NO,,A,2.375,,0.865,0.929
+Elite Series,elite,2026-12-15,18:50,SIN CUOTA,Vincenec O.,Pytlas W.,0.334,2.99,3.29,3.89,,,,,,,,5,pendiente,,,,2026-12-15 18:25,,notstarted,b13604576,,si,,,,,A,,,0.035,-3.234
+Czech Liga Pro,lp,2026-12-15,20:30,FLOJO,Ruzicka J.,Zahradka M.,0.447,2.24,2.46,2.91,,2.2,-0.018,,,,,3,pendiente,,,,2026-12-15 18:25,,notstarted,b13597255,,si,2.2,bot,NO,,LP,2.2,,0.08,-1.441
