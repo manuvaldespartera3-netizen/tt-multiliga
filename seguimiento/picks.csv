@@ -3640,13 +3640,14 @@ Czech Liga Pro,lp,2026-12-17,03:30,FLOJO,Klusacek P.,Briza F.,0.457,2.19,2.4,2.8
 Elite Series,elite,2026-12-17,03:10,SIN CUOTA,Zelezik J.,Warzecha M.,0.336,2.97,3.27,3.86,,,,,,,,1,ganado,3-2,,,2026-12-17 01:49,,finished,b13611372,,si,,,NOCHE,,A,,,0.574,-0.623
 Elite Series,elite,2026-12-17,03:30,SIN CUOTA,Fomin A.,Zmijewski A.,0.464,2.15,2.37,2.8,,,,,,,,1,ganado,3-1,,,2026-12-17 02:37,,finished,b13611508,,si,,,NOCHE,,A,,,0.615,-0.26
 Elite Series,elite,2026-12-17,03:35,SIN CUOTA,Lebek M.,Sokolowski O.,0.599,1.67,1.84,2.17,,,,,,,,1,perdido,1-3,,,2026-12-17 02:37,,finished,b13611507,,si,,,NOCHE,,A,,,0.776,-1.144
-Elite Series,elite,2026-12-17,07:40,FLOJO,Mlynarski F.,Kwapis J.,0.638,1.57,1.72,2.04,,1.5,-0.043,,,,,1,pendiente,,,,2026-12-17 05:35,,inprogress,b13608282,,si,1.5,bot,NOCHE,,A,1.5,,-0.462,-2.504
-Elite Series,elite,2026-12-17,07:40,FLOJO,Sikon M.,Adach R.,0.45,2.22,2.45,2.89,,2.1,-0.055,,,,,1,pendiente,,,,2026-12-17 05:35,,inprogress,b13608475,,si,2.1,bot,NOCHE,,A,2.1,,1.401,-3.608
-Elite Series,elite,2026-12-17,07:40,SIN CUOTA,Wisniewski B.,Adamus M.,0.578,1.73,1.9,2.25,,,,,,,,1,pendiente,,,,2026-12-17 05:53,,notstarted,b13612141,,si,,,NOCHE,,A,,,1.484,0.423
+Elite Series,elite,2026-12-17,07:40,FLOJO,Mlynarski F.,Kwapis J.,0.638,1.57,1.72,2.04,,1.5,-0.043,,,,1.363,1,perdido,0-3,-1,,2026-12-17 05:35,,finished,b13608282,,si,1.5,bot,NOCHE,,A,1.5,,-0.462,-2.504
+Elite Series,elite,2026-12-17,07:40,FLOJO,Sikon M.,Adach R.,0.45,2.22,2.45,2.89,,2.1,-0.055,,,,2.625,1,perdido,1-3,-1,,2026-12-17 05:35,,finished,b13608475,,si,2.1,bot,NOCHE,,A,2.1,,1.401,-3.608
+Elite Series,elite,2026-12-17,07:40,SIN CUOTA,Wisniewski B.,Adamus M.,0.578,1.73,1.9,2.25,,,,,,,,1,perdido,1-3,,,2026-12-17 05:53,,finished,b13612141,,si,,,NOCHE,,A,,,1.484,0.423
 Elite Series,elite,2026-12-17,08:05,APUESTA,Kolodziej K.,Poliniewicz G.,0.754,1.33,1.46,1.72,,1.333,0.005,,,,,1,pendiente,,,,2026-12-17 06:00,,notstarted,b13607838,,si,1.333,bot,NO,,A,1.333,,1.085,1.185
 Elite Series,elite,2026-12-17,08:05,FLOJO,Schaniel K.,Glanowski W.,0.641,1.56,1.71,2.03,,1.444,-0.074,,,,,1,pendiente,,,,2026-12-17 06:00,,notstarted,b13608334,,si,1.444,bot,NO,,A,1.444,,2.788,1.139
 Elite Series,elite,2026-12-17,06:50,SIN CUOTA,Lebek M.,Skotniczny R.,0.564,1.77,1.95,2.3,,,,,,,,4,ganado,3-0,,,2026-12-17 06:21,,finished,b13612225,,si,,,NOCHE,,A,,,-0.054,1.151
 Elite Series,elite,2026-12-17,08:00,SIN CUOTA,Solilo D.,Czerwinski B.,0.354,2.82,3.1,3.67,,,,,,,,1,pendiente,,,,2026-12-17 07:04,,notstarted,b13612309,,si,,,,,A,,,-1.361,0.725
-Elite Series,elite,2026-12-17,07:35,SIN CUOTA,Sulkowski B.,Filbrandt T.,0.392,2.55,2.81,3.32,,,,,,,,1,pendiente,,,,2026-12-17 07:09,,notstarted,b13612328,,si,,,NOCHE,,A,,,0.221,0.149
+Elite Series,elite,2026-12-17,07:35,SIN CUOTA,Sulkowski B.,Filbrandt T.,0.392,2.55,2.81,3.32,,,,,,,,1,ganado,3-1,,,2026-12-17 07:09,,finished,b13612328,,si,,,NOCHE,,A,,,0.221,0.149
 Elite Series,elite,2026-12-17,08:00,SIN CUOTA,Sokolowski O.,Tkaczyk H.,0.567,1.76,1.94,2.29,,,,,,,,5,pendiente,,,,2026-12-17 07:32,,notstarted,b13612357,,si,,,,,A,,,0.154,-2.367
 Elite Series,elite,2026-12-17,08:05,SIN CUOTA,Klocek K.,Adamus K.,0.496,2.02,2.22,2.62,,,,,,,,1,pendiente,,,,2026-12-17 07:38,,notstarted,b13612364,,si,,,,,A,,,1.357,0.175
+TT Cup,tt,2026-12-17,10:00,SIN CUOTA,Radlo S.,Gola P.,0.403,2.48,2.73,3.23,,,,,,,,1,pendiente,,,,2026-12-17 07:55,,notstarted,b13610785,,si,,,,,A,,,1.888,-0.329
